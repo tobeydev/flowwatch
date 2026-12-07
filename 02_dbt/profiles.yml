@@ -1,0 +1,12 @@
+flowwatch:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: localhost
+      port: 5433
+      user: flowwatch
+      password: "{{ env_var('DB_PASSWORD') }}"
+      dbname: flowwatch
+      schema: analytics
+      threads: 4

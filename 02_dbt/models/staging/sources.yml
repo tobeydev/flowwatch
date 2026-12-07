@@ -1,0 +1,9 @@
+version: 2
+sources:
+  - name: raw
+    schema: public
+    tables:
+      - name: raw_transfers
+        loaded_at_field: ingested_at
+        freshness:
+          warn_after: {count: 2, period: day}

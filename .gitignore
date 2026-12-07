@@ -1,0 +1,19 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# generated / local
+backfill.log
+*.parquet
+data/
+
+# dbt
+02_dbt/target/
+02_dbt/dbt_packages/
+02_dbt/logs/

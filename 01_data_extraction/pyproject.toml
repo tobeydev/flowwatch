@@ -1,0 +1,24 @@
+[project]
+name = "01-data-extraction"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "tobeydev", email = "tobechianonye@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "httpx>=0.29.0",
+    "pandas>=3.1.2",
+    "psycopg[binary]>=3.3.9",
+    "python-dotenv>=1.2.4",
+    "pyyaml>=6.0.4",
+    "web3>=8.0.0",
+]
+
+[project.scripts]
+01-data-extraction = "01_data_extraction:main"
+
+[build-system]
+requires = ["uv_build>=0.13.0,<0.14.0"]
+build-backend = "uv_build"

@@ -1,0 +1,17 @@
+chain: ethereum
+chain_id: 1
+
+token:
+  symbol: USDC
+  address: "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+  decimals: 6
+
+protocols:
+  - id: uniswap_v3_usdc_eth_03
+    name: Uniswap V3 USDC/ETH 0.3%
+    category: dex
+    holding_addresses:
+      - address: "0x8ad599c3A0ff1De082011EFDDc58f1908eb6e6D8"
+        role: pool
+    source: "https://etherscan.io/address/0x8ad599c3A0ff1De082011EFDDc58f1908eb6e6D8"
+    verified_on: "2026-12-06"
