@@ -23,3 +23,6 @@ dumps/
 02_dbt/target/
 02_dbt/dbt_packages/
 02_dbt/logs/
+
+# superseded local extraction pipeline (kept locally only)
+01_data_extraction/
