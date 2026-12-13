@@ -402,6 +402,47 @@ with uc1:
     metric = st.selectbox("Metric", ["outflow_usd", "inflow_usd", "net_outflow_usd", "gross_flow_usd"], index=0)
 with uc2:
     z = st.slider("Z-score threshold", 1.0, 5.0, 2.0, 0.5)
+
+with st.expander("How this works"):
+    st.markdown(
+        """
+        **Purpose:** flags days when an entity moved unusually compared with *its own* recent
+        history. It is a deterministic rule (no ML/LLM), not a claim of manipulation or impact.
+
+        **Metric options**
+        - `outflow_usd` — gross outflow that day (default)
+        - `inflow_usd` — gross inflow that day
+        - `net_outflow_usd` — `max(outflow - inflow, 0)` (net draining days only)
+        - `gross_flow_usd` — `inflow + outflow` (total activity)
+
+        **The rule** (baseline = previous 30 calendar days per entity, excluding the current day):
+
+        ```text
+        baseline_mean   = average(metric over previous 30 days)
+        baseline_stddev = standard deviation of those days
+        threshold       = baseline_mean + z * baseline_stddev
+        zscore          = (today_value - baseline_mean) / baseline_stddev
+
+        flag if: today_value > threshold
+        ```
+
+        It is **one-sided**: only unusually high values are flagged. Days with fewer than 14 prior
+        observations, values below $1,000, or zero variance are ignored.
+
+        **Z-score threshold** controls how many standard deviations above normal a day must be:
+        lower = more sensitive/noisier, higher = stricter/fewer alerts. Default `2.0` ≈ top 2–3%
+        for roughly normal data. Example: mean $5M, stddev $1M, z=2 → threshold $7M; a $9M day
+        has `zscore = 4.0` and is flagged.
+
+        **Reading the table:** `zscore` = how many standard deviations above normal;
+        `threshold_value` = the cutoff; `baseline_percentile` = share of prior days at or below
+        today's value (e.g. 0.97 = higher than 97% of them). Rows are sorted by `zscore` descending.
+
+        **Caveat:** “unusual” means unusual for that entity, not versus other protocols. The
+        mean/stddev are sensitive to past outliers, so treat this as an investigation signal.
+        """
+    )
+
 try:
     alerts = load(
         "/alerts/unusual-movements",
