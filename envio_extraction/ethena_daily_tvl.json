@@ -1,0 +1,6566 @@
+[
+  {
+    "date": "2023-12-14",
+    "protocol": "Ethena",
+    "tvl_usd": 7013345,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2023-12-15",
+    "protocol": "Ethena",
+    "tvl_usd": 12886301,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2023-12-16",
+    "protocol": "Ethena",
+    "tvl_usd": 21501680,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2023-12-17",
+    "protocol": "Ethena",
+    "tvl_usd": 21501680,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2023-12-18",
+    "protocol": "Ethena",
+    "tvl_usd": 21501680,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2023-12-19",
+    "protocol": "Ethena",
+    "tvl_usd": 32734789,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2023-12-20",
+    "protocol": "Ethena",
+    "tvl_usd": 37611689,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2023-12-21",
+    "protocol": "Ethena",
+    "tvl_usd": 44103681,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2023-12-22",
+    "protocol": "Ethena",
+    "tvl_usd": 49298257,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2023-12-23",
+    "protocol": "Ethena",
+    "tvl_usd": 54958802,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2023-12-24",
+    "protocol": "Ethena",
+    "tvl_usd": 57311257,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2023-12-25",
+    "protocol": "Ethena",
+    "tvl_usd": 59614171,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2023-12-26",
+    "protocol": "Ethena",
+    "tvl_usd": 63286470,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2023-12-27",
+    "protocol": "Ethena",
+    "tvl_usd": 63983210,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2023-12-28",
+    "protocol": "Ethena",
+    "tvl_usd": 71345358,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2023-12-29",
+    "protocol": "Ethena",
+    "tvl_usd": 73085631,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2023-12-30",
+    "protocol": "Ethena",
+    "tvl_usd": 79210569,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2023-12-31",
+    "protocol": "Ethena",
+    "tvl_usd": 84763418,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-01",
+    "protocol": "Ethena",
+    "tvl_usd": 86250148,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-02",
+    "protocol": "Ethena",
+    "tvl_usd": 91689999,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-03",
+    "protocol": "Ethena",
+    "tvl_usd": 101703659,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-04",
+    "protocol": "Ethena",
+    "tvl_usd": 104886816,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-05",
+    "protocol": "Ethena",
+    "tvl_usd": 106064418,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-06",
+    "protocol": "Ethena",
+    "tvl_usd": 106668319,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-07",
+    "protocol": "Ethena",
+    "tvl_usd": 110664820,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-08",
+    "protocol": "Ethena",
+    "tvl_usd": 110182278,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-09",
+    "protocol": "Ethena",
+    "tvl_usd": 113143471,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-10",
+    "protocol": "Ethena",
+    "tvl_usd": 117024561,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-11",
+    "protocol": "Ethena",
+    "tvl_usd": 117438884,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-12",
+    "protocol": "Ethena",
+    "tvl_usd": 117555972,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-13",
+    "protocol": "Ethena",
+    "tvl_usd": 118121827,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-14",
+    "protocol": "Ethena",
+    "tvl_usd": 118660181,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-15",
+    "protocol": "Ethena",
+    "tvl_usd": 118500436,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-16",
+    "protocol": "Ethena",
+    "tvl_usd": 123104423,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-17",
+    "protocol": "Ethena",
+    "tvl_usd": 124545576,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-18",
+    "protocol": "Ethena",
+    "tvl_usd": 126058547,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-19",
+    "protocol": "Ethena",
+    "tvl_usd": 125367709,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-20",
+    "protocol": "Ethena",
+    "tvl_usd": 131115628,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-21",
+    "protocol": "Ethena",
+    "tvl_usd": 131377597,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-22",
+    "protocol": "Ethena",
+    "tvl_usd": 132119029,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-23",
+    "protocol": "Ethena",
+    "tvl_usd": 131332606,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-24",
+    "protocol": "Ethena",
+    "tvl_usd": 131663576,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-25",
+    "protocol": "Ethena",
+    "tvl_usd": 131302828,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-26",
+    "protocol": "Ethena",
+    "tvl_usd": 131704523,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-27",
+    "protocol": "Ethena",
+    "tvl_usd": 131773944,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-28",
+    "protocol": "Ethena",
+    "tvl_usd": 131557059,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-29",
+    "protocol": "Ethena",
+    "tvl_usd": 131674033,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-30",
+    "protocol": "Ethena",
+    "tvl_usd": 133214941,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-01-31",
+    "protocol": "Ethena",
+    "tvl_usd": 135308781,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-02-01",
+    "protocol": "Ethena",
+    "tvl_usd": 139557086,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-02-02",
+    "protocol": "Ethena",
+    "tvl_usd": 146630077,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-02-03",
+    "protocol": "Ethena",
+    "tvl_usd": 152484998,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-02-04",
+    "protocol": "Ethena",
+    "tvl_usd": 152586188,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-02-05",
+    "protocol": "Ethena",
+    "tvl_usd": 155142504,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-02-06",
+    "protocol": "Ethena",
+    "tvl_usd": 156200359,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-02-07",
+    "protocol": "Ethena",
+    "tvl_usd": 164279344,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-02-08",
+    "protocol": "Ethena",
+    "tvl_usd": 178700609,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-02-09",
+    "protocol": "Ethena",
+    "tvl_usd": 178889932,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-02-10",
+    "protocol": "Ethena",
+    "tvl_usd": 198946376,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-02-11",
+    "protocol": "Ethena",
+    "tvl_usd": 208480573,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-02-12",
+    "protocol": "Ethena",
+    "tvl_usd": 208662205,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-02-13",
+    "protocol": "Ethena",
+    "tvl_usd": 209012887,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-02-14",
+    "protocol": "Ethena",
+    "tvl_usd": 224183698,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-02-15",
+    "protocol": "Ethena",
+    "tvl_usd": 224420690,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-02-16",
+    "protocol": "Ethena",
+    "tvl_usd": 225993856,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-02-17",
+    "protocol": "Ethena",
+    "tvl_usd": 233468591,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-02-18",
+    "protocol": "Ethena",
+    "tvl_usd": 237776334,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-02-19",
+    "protocol": "Ethena",
+    "tvl_usd": 242162225,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-02-20",
+    "protocol": "Ethena",
+    "tvl_usd": 279383934,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-02-21",
+    "protocol": "Ethena",
+    "tvl_usd": 334802385,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-02-22",
+    "protocol": "Ethena",
+    "tvl_usd": 364625687,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-02-23",
+    "protocol": "Ethena",
+    "tvl_usd": 413999023,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-02-24",
+    "protocol": "Ethena",
+    "tvl_usd": 420890695,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-02-25",
+    "protocol": "Ethena",
+    "tvl_usd": 428090159,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-02-26",
+    "protocol": "Ethena",
+    "tvl_usd": 437651677,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-02-27",
+    "protocol": "Ethena",
+    "tvl_usd": 483126798,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-02-28",
+    "protocol": "Ethena",
+    "tvl_usd": 498043647,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-02-29",
+    "protocol": "Ethena",
+    "tvl_usd": 519531850,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-01",
+    "protocol": "Ethena",
+    "tvl_usd": 585124593,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-02",
+    "protocol": "Ethena",
+    "tvl_usd": 619855372,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-03",
+    "protocol": "Ethena",
+    "tvl_usd": 671527079,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-04",
+    "protocol": "Ethena",
+    "tvl_usd": 713039676,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-05",
+    "protocol": "Ethena",
+    "tvl_usd": 780138319,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-06",
+    "protocol": "Ethena",
+    "tvl_usd": 811894906,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-07",
+    "protocol": "Ethena",
+    "tvl_usd": 825784695,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-08",
+    "protocol": "Ethena",
+    "tvl_usd": 829359065,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-09",
+    "protocol": "Ethena",
+    "tvl_usd": 843404329,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-10",
+    "protocol": "Ethena",
+    "tvl_usd": 851419712,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-11",
+    "protocol": "Ethena",
+    "tvl_usd": 868514588,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-12",
+    "protocol": "Ethena",
+    "tvl_usd": 900865238,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-13",
+    "protocol": "Ethena",
+    "tvl_usd": 957013666,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-14",
+    "protocol": "Ethena",
+    "tvl_usd": 1000006684,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-15",
+    "protocol": "Ethena",
+    "tvl_usd": 1057035234,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-16",
+    "protocol": "Ethena",
+    "tvl_usd": 1079484607,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-17",
+    "protocol": "Ethena",
+    "tvl_usd": 1100131852,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-18",
+    "protocol": "Ethena",
+    "tvl_usd": 1113011242,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-19",
+    "protocol": "Ethena",
+    "tvl_usd": 1148040673,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-20",
+    "protocol": "Ethena",
+    "tvl_usd": 1175283679,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-21",
+    "protocol": "Ethena",
+    "tvl_usd": 1197540659,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-22",
+    "protocol": "Ethena",
+    "tvl_usd": 1225474373,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-23",
+    "protocol": "Ethena",
+    "tvl_usd": 1273312108,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-24",
+    "protocol": "Ethena",
+    "tvl_usd": 1284744513,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-25",
+    "protocol": "Ethena",
+    "tvl_usd": 1303537706,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-26",
+    "protocol": "Ethena",
+    "tvl_usd": 1325399266,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-27",
+    "protocol": "Ethena",
+    "tvl_usd": 1343041566,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-28",
+    "protocol": "Ethena",
+    "tvl_usd": 1370495331,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-29",
+    "protocol": "Ethena",
+    "tvl_usd": 1399043686,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-30",
+    "protocol": "Ethena",
+    "tvl_usd": 1506114054,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-03-31",
+    "protocol": "Ethena",
+    "tvl_usd": 1532428086,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-04-01",
+    "protocol": "Ethena",
+    "tvl_usd": 1538960329,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-04-02",
+    "protocol": "Ethena",
+    "tvl_usd": 1558559475,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-04-03",
+    "protocol": "Ethena",
+    "tvl_usd": 1782968867,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-04-04",
+    "protocol": "Ethena",
+    "tvl_usd": 1972659882,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-04-05",
+    "protocol": "Ethena",
+    "tvl_usd": 1996242220,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-04-06",
+    "protocol": "Ethena",
+    "tvl_usd": 2011963555,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-04-07",
+    "protocol": "Ethena",
+    "tvl_usd": 2045053085,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-04-08",
+    "protocol": "Ethena",
+    "tvl_usd": 2067124457,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-04-09",
+    "protocol": "Ethena",
+    "tvl_usd": 2202267892,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-04-10",
+    "protocol": "Ethena",
+    "tvl_usd": 2277330507,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-04-11",
+    "protocol": "Ethena",
+    "tvl_usd": 2326834136,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-04-12",
+    "protocol": "Ethena",
+    "tvl_usd": 2361713136,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-04-13",
+    "protocol": "Ethena",
+    "tvl_usd": 2388370259,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-04-14",
+    "protocol": "Ethena",
+    "tvl_usd": 2388321610,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-04-15",
+    "protocol": "Ethena",
+    "tvl_usd": 2361665223,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-04-16",
+    "protocol": "Ethena",
+    "tvl_usd": 2366029431,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-04-17",
+    "protocol": "Ethena",
+    "tvl_usd": 2357133844,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-04-18",
+    "protocol": "Ethena",
+    "tvl_usd": 2366809171,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-04-19",
+    "protocol": "Ethena",
+    "tvl_usd": 2367232030,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-04-20",
+    "protocol": "Ethena",
+    "tvl_usd": 2364867163,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-04-21",
+    "protocol": "Ethena",
+    "tvl_usd": 2364413108,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-04-22",
+    "protocol": "Ethena",
+    "tvl_usd": 2361621036,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-04-23",
+    "protocol": "Ethena",
+    "tvl_usd": 2372709328,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-04-24",
+    "protocol": "Ethena",
+    "tvl_usd": 2371976134,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-04-25",
+    "protocol": "Ethena",
+    "tvl_usd": 2367032621,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-04-26",
+    "protocol": "Ethena",
+    "tvl_usd": 2365592942,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-04-27",
+    "protocol": "Ethena",
+    "tvl_usd": 2355083262,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-04-28",
+    "protocol": "Ethena",
+    "tvl_usd": 2348083775,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-04-29",
+    "protocol": "Ethena",
+    "tvl_usd": 2348384260,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-04-30",
+    "protocol": "Ethena",
+    "tvl_usd": 2355242501,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-01",
+    "protocol": "Ethena",
+    "tvl_usd": 2337403076,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-02",
+    "protocol": "Ethena",
+    "tvl_usd": 2310589986,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-03",
+    "protocol": "Ethena",
+    "tvl_usd": 2299784463,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-04",
+    "protocol": "Ethena",
+    "tvl_usd": 2297061077,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-05",
+    "protocol": "Ethena",
+    "tvl_usd": 2291010998,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-06",
+    "protocol": "Ethena",
+    "tvl_usd": 2289553254,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-07",
+    "protocol": "Ethena",
+    "tvl_usd": 2291560881,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-08",
+    "protocol": "Ethena",
+    "tvl_usd": 2295852433,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-09",
+    "protocol": "Ethena",
+    "tvl_usd": 2298145992,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-10",
+    "protocol": "Ethena",
+    "tvl_usd": 2296762610,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-11",
+    "protocol": "Ethena",
+    "tvl_usd": 2305789846,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-12",
+    "protocol": "Ethena",
+    "tvl_usd": 2301686967,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-13",
+    "protocol": "Ethena",
+    "tvl_usd": 2307488641,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-14",
+    "protocol": "Ethena",
+    "tvl_usd": 2310488619,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-15",
+    "protocol": "Ethena",
+    "tvl_usd": 2311177408,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-16",
+    "protocol": "Ethena",
+    "tvl_usd": 2312332369,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-17",
+    "protocol": "Ethena",
+    "tvl_usd": 2340956228,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-18",
+    "protocol": "Ethena",
+    "tvl_usd": 2401901962,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-19",
+    "protocol": "Ethena",
+    "tvl_usd": 2442243118,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-20",
+    "protocol": "Ethena",
+    "tvl_usd": 2451101139,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-21",
+    "protocol": "Ethena",
+    "tvl_usd": 2496120017,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-22",
+    "protocol": "Ethena",
+    "tvl_usd": 2553267845,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-23",
+    "protocol": "Ethena",
+    "tvl_usd": 2560230556,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-24",
+    "protocol": "Ethena",
+    "tvl_usd": 2661345488,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-25",
+    "protocol": "Ethena",
+    "tvl_usd": 2749569071,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-26",
+    "protocol": "Ethena",
+    "tvl_usd": 2766568901,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-27",
+    "protocol": "Ethena",
+    "tvl_usd": 2787668694,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-28",
+    "protocol": "Ethena",
+    "tvl_usd": 2845705169,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-29",
+    "protocol": "Ethena",
+    "tvl_usd": 2896468014,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-30",
+    "protocol": "Ethena",
+    "tvl_usd": 2928141990,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-05-31",
+    "protocol": "Ethena",
+    "tvl_usd": 2970024151,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-06-01",
+    "protocol": "Ethena",
+    "tvl_usd": 2997470362,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-06-02",
+    "protocol": "Ethena",
+    "tvl_usd": 3016552827,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-06-03",
+    "protocol": "Ethena",
+    "tvl_usd": 3034601468,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-06-04",
+    "protocol": "Ethena",
+    "tvl_usd": 3071485942,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-06-05",
+    "protocol": "Ethena",
+    "tvl_usd": 3110653422,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-06-06",
+    "protocol": "Ethena",
+    "tvl_usd": 3153332325,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-06-07",
+    "protocol": "Ethena",
+    "tvl_usd": 3216935450,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-06-08",
+    "protocol": "Ethena",
+    "tvl_usd": 3277014052,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-06-09",
+    "protocol": "Ethena",
+    "tvl_usd": 3338070536,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-06-10",
+    "protocol": "Ethena",
+    "tvl_usd": 3387778259,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-06-11",
+    "protocol": "Ethena",
+    "tvl_usd": 3398126040,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-06-12",
+    "protocol": "Ethena",
+    "tvl_usd": 3433666294,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-06-13",
+    "protocol": "Ethena",
+    "tvl_usd": 3465391369,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-06-14",
+    "protocol": "Ethena",
+    "tvl_usd": 3492692271,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-06-15",
+    "protocol": "Ethena",
+    "tvl_usd": 3518919746,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-06-16",
+    "protocol": "Ethena",
+    "tvl_usd": 3523287928,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-06-17",
+    "protocol": "Ethena",
+    "tvl_usd": 3528621311,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-06-18",
+    "protocol": "Ethena",
+    "tvl_usd": 3527770726,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-06-19",
+    "protocol": "Ethena",
+    "tvl_usd": 3528080386,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-06-20",
+    "protocol": "Ethena",
+    "tvl_usd": 3533177860,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-06-21",
+    "protocol": "Ethena",
+    "tvl_usd": 3567684766,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-06-22",
+    "protocol": "Ethena",
+    "tvl_usd": 3571616137,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-06-23",
+    "protocol": "Ethena",
+    "tvl_usd": 3575684699,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-06-24",
+    "protocol": "Ethena",
+    "tvl_usd": 3563797228,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-06-25",
+    "protocol": "Ethena",
+    "tvl_usd": 3566137381,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-06-26",
+    "protocol": "Ethena",
+    "tvl_usd": 3578406851,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-06-27",
+    "protocol": "Ethena",
+    "tvl_usd": 3573384601,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-06-28",
+    "protocol": "Ethena",
+    "tvl_usd": 3598393017,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-06-29",
+    "protocol": "Ethena",
+    "tvl_usd": 3601754486,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-06-30",
+    "protocol": "Ethena",
+    "tvl_usd": 3599760275,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-01",
+    "protocol": "Ethena",
+    "tvl_usd": 3601272243,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-02",
+    "protocol": "Ethena",
+    "tvl_usd": 3601757143,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-03",
+    "protocol": "Ethena",
+    "tvl_usd": 3603191104,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-04",
+    "protocol": "Ethena",
+    "tvl_usd": 3612468063,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-05",
+    "protocol": "Ethena",
+    "tvl_usd": 3587744713,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-06",
+    "protocol": "Ethena",
+    "tvl_usd": 3511695262,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-07",
+    "protocol": "Ethena",
+    "tvl_usd": 3481070629,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-08",
+    "protocol": "Ethena",
+    "tvl_usd": 3471415967,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-09",
+    "protocol": "Ethena",
+    "tvl_usd": 3460833273,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-10",
+    "protocol": "Ethena",
+    "tvl_usd": 3454531336,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-11",
+    "protocol": "Ethena",
+    "tvl_usd": 3445161373,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-12",
+    "protocol": "Ethena",
+    "tvl_usd": 3448198307,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-13",
+    "protocol": "Ethena",
+    "tvl_usd": 3424226401,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-14",
+    "protocol": "Ethena",
+    "tvl_usd": 3411405419,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-15",
+    "protocol": "Ethena",
+    "tvl_usd": 3426474899,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-16",
+    "protocol": "Ethena",
+    "tvl_usd": 3391260797,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-17",
+    "protocol": "Ethena",
+    "tvl_usd": 3393715328,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-18",
+    "protocol": "Ethena",
+    "tvl_usd": 3394056755,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-19",
+    "protocol": "Ethena",
+    "tvl_usd": 3398938169,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-20",
+    "protocol": "Ethena",
+    "tvl_usd": 3399659781,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-21",
+    "protocol": "Ethena",
+    "tvl_usd": 3401303769,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-22",
+    "protocol": "Ethena",
+    "tvl_usd": 3400792884,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-23",
+    "protocol": "Ethena",
+    "tvl_usd": 3400238610,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-24",
+    "protocol": "Ethena",
+    "tvl_usd": 3400219270,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-25",
+    "protocol": "Ethena",
+    "tvl_usd": 3399289326,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-26",
+    "protocol": "Ethena",
+    "tvl_usd": 3308792066,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-27",
+    "protocol": "Ethena",
+    "tvl_usd": 3244245937,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-28",
+    "protocol": "Ethena",
+    "tvl_usd": 3227510390,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-29",
+    "protocol": "Ethena",
+    "tvl_usd": 3220074330,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-30",
+    "protocol": "Ethena",
+    "tvl_usd": 3214179310,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-07-31",
+    "protocol": "Ethena",
+    "tvl_usd": 3207502025,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-01",
+    "protocol": "Ethena",
+    "tvl_usd": 3207693297,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-02",
+    "protocol": "Ethena",
+    "tvl_usd": 3200404540,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-03",
+    "protocol": "Ethena",
+    "tvl_usd": 3220264325,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-04",
+    "protocol": "Ethena",
+    "tvl_usd": 3205788715,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-05",
+    "protocol": "Ethena",
+    "tvl_usd": 3206266207,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-06",
+    "protocol": "Ethena",
+    "tvl_usd": 3111650824,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-07",
+    "protocol": "Ethena",
+    "tvl_usd": 3111310148,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-08",
+    "protocol": "Ethena",
+    "tvl_usd": 3113451642,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-09",
+    "protocol": "Ethena",
+    "tvl_usd": 3114971721,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-10",
+    "protocol": "Ethena",
+    "tvl_usd": 3117890642,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-11",
+    "protocol": "Ethena",
+    "tvl_usd": 3114286564,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-12",
+    "protocol": "Ethena",
+    "tvl_usd": 3120472093,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-13",
+    "protocol": "Ethena",
+    "tvl_usd": 3112242081,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-14",
+    "protocol": "Ethena",
+    "tvl_usd": 3113688832,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-15",
+    "protocol": "Ethena",
+    "tvl_usd": 3101805603,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-16",
+    "protocol": "Ethena",
+    "tvl_usd": 3095753874,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-17",
+    "protocol": "Ethena",
+    "tvl_usd": 3089987717,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-18",
+    "protocol": "Ethena",
+    "tvl_usd": 3086701845,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-19",
+    "protocol": "Ethena",
+    "tvl_usd": 3083668335,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-20",
+    "protocol": "Ethena",
+    "tvl_usd": 3064340938,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-21",
+    "protocol": "Ethena",
+    "tvl_usd": 3045941802,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-22",
+    "protocol": "Ethena",
+    "tvl_usd": 3026930740,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-23",
+    "protocol": "Ethena",
+    "tvl_usd": 3003598179,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-24",
+    "protocol": "Ethena",
+    "tvl_usd": 2969033392,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-25",
+    "protocol": "Ethena",
+    "tvl_usd": 2950951918,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-26",
+    "protocol": "Ethena",
+    "tvl_usd": 2943740196,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-27",
+    "protocol": "Ethena",
+    "tvl_usd": 2933220521,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-28",
+    "protocol": "Ethena",
+    "tvl_usd": 2921747250,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-29",
+    "protocol": "Ethena",
+    "tvl_usd": 2901967624,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-30",
+    "protocol": "Ethena",
+    "tvl_usd": 2889866358,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-08-31",
+    "protocol": "Ethena",
+    "tvl_usd": 2839844045,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-09-01",
+    "protocol": "Ethena",
+    "tvl_usd": 2834489909,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-09-02",
+    "protocol": "Ethena",
+    "tvl_usd": 2803135629,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-09-03",
+    "protocol": "Ethena",
+    "tvl_usd": 2715888375,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-09-04",
+    "protocol": "Ethena",
+    "tvl_usd": 2703076967,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-09-05",
+    "protocol": "Ethena",
+    "tvl_usd": 2690179987,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-09-06",
+    "protocol": "Ethena",
+    "tvl_usd": 2693770181,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-09-07",
+    "protocol": "Ethena",
+    "tvl_usd": 2691014770,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-09-08",
+    "protocol": "Ethena",
+    "tvl_usd": 2691052782,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-09-09",
+    "protocol": "Ethena",
+    "tvl_usd": 2691346411,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-09-10",
+    "protocol": "Ethena",
+    "tvl_usd": 2691548198,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-09-11",
+    "protocol": "Ethena",
+    "tvl_usd": 2688475437,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-09-12",
+    "protocol": "Ethena",
+    "tvl_usd": 2687350865,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-09-13",
+    "protocol": "Ethena",
+    "tvl_usd": 2683263016,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-09-14",
+    "protocol": "Ethena",
+    "tvl_usd": 2671620123,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-09-15",
+    "protocol": "Ethena",
+    "tvl_usd": 2666821768,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-09-16",
+    "protocol": "Ethena",
+    "tvl_usd": 2659155780,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-09-17",
+    "protocol": "Ethena",
+    "tvl_usd": 2614034701,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-09-18",
+    "protocol": "Ethena",
+    "tvl_usd": 2601180349,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-09-19",
+    "protocol": "Ethena",
+    "tvl_usd": 2597109148,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-09-20",
+    "protocol": "Ethena",
+    "tvl_usd": 2593501236,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-09-21",
+    "protocol": "Ethena",
+    "tvl_usd": 2588149015,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-09-22",
+    "protocol": "Ethena",
+    "tvl_usd": 2583904931,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-09-23",
+    "protocol": "Ethena",
+    "tvl_usd": 2588417601,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-09-24",
+    "protocol": "Ethena",
+    "tvl_usd": 2572451073,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-09-25",
+    "protocol": "Ethena",
+    "tvl_usd": 2546943345,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-09-26",
+    "protocol": "Ethena",
+    "tvl_usd": 2556625309,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-09-27",
+    "protocol": "Ethena",
+    "tvl_usd": 2549662633,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-09-28",
+    "protocol": "Ethena",
+    "tvl_usd": 2550535739,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-09-29",
+    "protocol": "Ethena",
+    "tvl_usd": 2550051121,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-09-30",
+    "protocol": "Ethena",
+    "tvl_usd": 2543481016,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-01",
+    "protocol": "Ethena",
+    "tvl_usd": 2534368863,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-02",
+    "protocol": "Ethena",
+    "tvl_usd": 2530380978,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-03",
+    "protocol": "Ethena",
+    "tvl_usd": 2536998014,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-04",
+    "protocol": "Ethena",
+    "tvl_usd": 2535135168,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-05",
+    "protocol": "Ethena",
+    "tvl_usd": 2534998189,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-06",
+    "protocol": "Ethena",
+    "tvl_usd": 2532543946,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-07",
+    "protocol": "Ethena",
+    "tvl_usd": 2476540788,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-08",
+    "protocol": "Ethena",
+    "tvl_usd": 2474029849,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-09",
+    "protocol": "Ethena",
+    "tvl_usd": 2456202563,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-10",
+    "protocol": "Ethena",
+    "tvl_usd": 2452057110,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-11",
+    "protocol": "Ethena",
+    "tvl_usd": 2437361279,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-12",
+    "protocol": "Ethena",
+    "tvl_usd": 2432315055,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-13",
+    "protocol": "Ethena",
+    "tvl_usd": 2435094988,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-14",
+    "protocol": "Ethena",
+    "tvl_usd": 2434454329,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-15",
+    "protocol": "Ethena",
+    "tvl_usd": 2433808978,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-16",
+    "protocol": "Ethena",
+    "tvl_usd": 2433684320,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-17",
+    "protocol": "Ethena",
+    "tvl_usd": 2414595275,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-18",
+    "protocol": "Ethena",
+    "tvl_usd": 2435745347,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-19",
+    "protocol": "Ethena",
+    "tvl_usd": 2439847508,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-20",
+    "protocol": "Ethena",
+    "tvl_usd": 2511672092,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-21",
+    "protocol": "Ethena",
+    "tvl_usd": 2547990295,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-22",
+    "protocol": "Ethena",
+    "tvl_usd": 2545937538,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-23",
+    "protocol": "Ethena",
+    "tvl_usd": 2574740942,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-24",
+    "protocol": "Ethena",
+    "tvl_usd": 2602326415,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-25",
+    "protocol": "Ethena",
+    "tvl_usd": 2606868162,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-26",
+    "protocol": "Ethena",
+    "tvl_usd": 2619761098,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-27",
+    "protocol": "Ethena",
+    "tvl_usd": 2619990814,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-28",
+    "protocol": "Ethena",
+    "tvl_usd": 2616563893,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-29",
+    "protocol": "Ethena",
+    "tvl_usd": 2686456322,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-30",
+    "protocol": "Ethena",
+    "tvl_usd": 2698541912,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-10-31",
+    "protocol": "Ethena",
+    "tvl_usd": 2722913229,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-11-01",
+    "protocol": "Ethena",
+    "tvl_usd": 2738909014,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-11-02",
+    "protocol": "Ethena",
+    "tvl_usd": 2754645635,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-11-03",
+    "protocol": "Ethena",
+    "tvl_usd": 2758683283,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-11-04",
+    "protocol": "Ethena",
+    "tvl_usd": 2772163825,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-11-05",
+    "protocol": "Ethena",
+    "tvl_usd": 2791476465,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-11-06",
+    "protocol": "Ethena",
+    "tvl_usd": 2801594330,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-11-07",
+    "protocol": "Ethena",
+    "tvl_usd": 2809653072,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-11-08",
+    "protocol": "Ethena",
+    "tvl_usd": 2865415523,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-11-09",
+    "protocol": "Ethena",
+    "tvl_usd": 2905472717,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-11-10",
+    "protocol": "Ethena",
+    "tvl_usd": 2912203018,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-11-11",
+    "protocol": "Ethena",
+    "tvl_usd": 2917233825,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-11-12",
+    "protocol": "Ethena",
+    "tvl_usd": 3013398374,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-11-13",
+    "protocol": "Ethena",
+    "tvl_usd": 2997201882,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-11-14",
+    "protocol": "Ethena",
+    "tvl_usd": 3039492857,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-11-15",
+    "protocol": "Ethena",
+    "tvl_usd": 3099008420,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-11-16",
+    "protocol": "Ethena",
+    "tvl_usd": 3163647384,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-11-17",
+    "protocol": "Ethena",
+    "tvl_usd": 3206602398,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-11-18",
+    "protocol": "Ethena",
+    "tvl_usd": 3277924030,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-11-19",
+    "protocol": "Ethena",
+    "tvl_usd": 3354209135,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-11-20",
+    "protocol": "Ethena",
+    "tvl_usd": 3467772684,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-11-21",
+    "protocol": "Ethena",
+    "tvl_usd": 3561443467,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-11-22",
+    "protocol": "Ethena",
+    "tvl_usd": 3680498171,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-11-23",
+    "protocol": "Ethena",
+    "tvl_usd": 3801550618,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-11-24",
+    "protocol": "Ethena",
+    "tvl_usd": 3823327411,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-11-25",
+    "protocol": "Ethena",
+    "tvl_usd": 3854400418,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-11-26",
+    "protocol": "Ethena",
+    "tvl_usd": 3892458705,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-11-27",
+    "protocol": "Ethena",
+    "tvl_usd": 4016778277,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-11-28",
+    "protocol": "Ethena",
+    "tvl_usd": 4081522342,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-11-29",
+    "protocol": "Ethena",
+    "tvl_usd": 4124358015,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-11-30",
+    "protocol": "Ethena",
+    "tvl_usd": 4360673846,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-01",
+    "protocol": "Ethena",
+    "tvl_usd": 4436660511,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-02",
+    "protocol": "Ethena",
+    "tvl_usd": 4473844960,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-03",
+    "protocol": "Ethena",
+    "tvl_usd": 4764278450,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-04",
+    "protocol": "Ethena",
+    "tvl_usd": 4809964417,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-05",
+    "protocol": "Ethena",
+    "tvl_usd": 4870402090,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-06",
+    "protocol": "Ethena",
+    "tvl_usd": 5203271111,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-07",
+    "protocol": "Ethena",
+    "tvl_usd": 5234710841,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-08",
+    "protocol": "Ethena",
+    "tvl_usd": 5264369461,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-09",
+    "protocol": "Ethena",
+    "tvl_usd": 5499138654,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-10",
+    "protocol": "Ethena",
+    "tvl_usd": 5540705438,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-11",
+    "protocol": "Ethena",
+    "tvl_usd": 5564003886,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-12",
+    "protocol": "Ethena",
+    "tvl_usd": 5637886367,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-13",
+    "protocol": "Ethena",
+    "tvl_usd": 5724097401,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-14",
+    "protocol": "Ethena",
+    "tvl_usd": 5806773641,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-15",
+    "protocol": "Ethena",
+    "tvl_usd": 5823768014,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-16",
+    "protocol": "Ethena",
+    "tvl_usd": 5871755054,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-17",
+    "protocol": "Ethena",
+    "tvl_usd": 5948237812.37502,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-18",
+    "protocol": "Ethena",
+    "tvl_usd": 5985839952.57915,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-19",
+    "protocol": "Ethena",
+    "tvl_usd": 6001326265.57636,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-20",
+    "protocol": "Ethena",
+    "tvl_usd": 6013020289.63815,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-21",
+    "protocol": "Ethena",
+    "tvl_usd": 5945969794.41731,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-22",
+    "protocol": "Ethena",
+    "tvl_usd": 5946164831.41731,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-23",
+    "protocol": "Ethena",
+    "tvl_usd": 5940598546.99028,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-24",
+    "protocol": "Ethena",
+    "tvl_usd": 5938623398.24514,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-25",
+    "protocol": "Ethena",
+    "tvl_usd": 5936079933.57257,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-26",
+    "protocol": "Ethena",
+    "tvl_usd": 5938447667.17303,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-27",
+    "protocol": "Ethena",
+    "tvl_usd": 5934370126.71465,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-28",
+    "protocol": "Ethena",
+    "tvl_usd": 5916789303.90896,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-29",
+    "protocol": "Ethena",
+    "tvl_usd": 5909730117.96791,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-30",
+    "protocol": "Ethena",
+    "tvl_usd": 5894067614.67243,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2024-12-31",
+    "protocol": "Ethena",
+    "tvl_usd": 5889368151.66005,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-01",
+    "protocol": "Ethena",
+    "tvl_usd": 5882237407.19731,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-02",
+    "protocol": "Ethena",
+    "tvl_usd": 5948591995,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-03",
+    "protocol": "Ethena",
+    "tvl_usd": 5945259590,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-04",
+    "protocol": "Ethena",
+    "tvl_usd": 5874548667.73269,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-05",
+    "protocol": "Ethena",
+    "tvl_usd": 5852886146.19731,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-06",
+    "protocol": "Ethena",
+    "tvl_usd": 5844252048.70154,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-07",
+    "protocol": "Ethena",
+    "tvl_usd": 5844116322.00095,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-08",
+    "protocol": "Ethena",
+    "tvl_usd": 5822960991.95176,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-09",
+    "protocol": "Ethena",
+    "tvl_usd": 5817535342.19731,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-10",
+    "protocol": "Ethena",
+    "tvl_usd": 5826799393.53791,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-11",
+    "protocol": "Ethena",
+    "tvl_usd": 5796700255.94463,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-12",
+    "protocol": "Ethena",
+    "tvl_usd": 5799405665.19731,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-13",
+    "protocol": "Ethena",
+    "tvl_usd": 5804753216.19731,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-14",
+    "protocol": "Ethena",
+    "tvl_usd": 5813597292.76793,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-15",
+    "protocol": "Ethena",
+    "tvl_usd": 5802555768.23298,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-16",
+    "protocol": "Ethena",
+    "tvl_usd": 5838436734.97751,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-17",
+    "protocol": "Ethena",
+    "tvl_usd": 5834305464.42267,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-18",
+    "protocol": "Ethena",
+    "tvl_usd": 5833662518.19731,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-19",
+    "protocol": "Ethena",
+    "tvl_usd": 5830040838.19731,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-20",
+    "protocol": "Ethena",
+    "tvl_usd": 5819482789.21551,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-21",
+    "protocol": "Ethena",
+    "tvl_usd": 5786350289.83443,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-22",
+    "protocol": "Ethena",
+    "tvl_usd": 5757400492.19731,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-23",
+    "protocol": "Ethena",
+    "tvl_usd": 5745556110.19731,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-24",
+    "protocol": "Ethena",
+    "tvl_usd": 5768376318.32701,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-25",
+    "protocol": "Ethena",
+    "tvl_usd": 5781727600.60561,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-26",
+    "protocol": "Ethena",
+    "tvl_usd": 5784750642.19731,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-27",
+    "protocol": "Ethena",
+    "tvl_usd": 5791693936.92338,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-28",
+    "protocol": "Ethena",
+    "tvl_usd": 5792730864.80139,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-29",
+    "protocol": "Ethena",
+    "tvl_usd": 5851939884.13547,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-30",
+    "protocol": "Ethena",
+    "tvl_usd": 5901052182.19731,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-01-31",
+    "protocol": "Ethena",
+    "tvl_usd": 5945059913.63545,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-02-01",
+    "protocol": "Ethena",
+    "tvl_usd": 6091654309.19731,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-02-02",
+    "protocol": "Ethena",
+    "tvl_usd": 6120373367.19731,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-02-03",
+    "protocol": "Ethena",
+    "tvl_usd": 6117346479.90314,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-02-04",
+    "protocol": "Ethena",
+    "tvl_usd": 6065209480.97751,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-02-05",
+    "protocol": "Ethena",
+    "tvl_usd": 6053819357.80722,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-02-06",
+    "protocol": "Ethena",
+    "tvl_usd": 6064249206.97751,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-02-07",
+    "protocol": "Ethena",
+    "tvl_usd": 6069668297.19731,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-02-08",
+    "protocol": "Ethena",
+    "tvl_usd": 6074752029.97504,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-02-09",
+    "protocol": "Ethena",
+    "tvl_usd": 6069939305.97751,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-02-10",
+    "protocol": "Ethena",
+    "tvl_usd": 6069901245.19731,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-02-11",
+    "protocol": "Ethena",
+    "tvl_usd": 6074372576.19731,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-02-12",
+    "protocol": "Ethena",
+    "tvl_usd": 6037812682.19731,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-02-13",
+    "protocol": "Ethena",
+    "tvl_usd": 6024004050.19731,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-02-14",
+    "protocol": "Ethena",
+    "tvl_usd": 6012028250.19731,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-02-15",
+    "protocol": "Ethena",
+    "tvl_usd": 6007703917.19731,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-02-16",
+    "protocol": "Ethena",
+    "tvl_usd": 5987417399.80328,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-02-17",
+    "protocol": "Ethena",
+    "tvl_usd": 5978558601.19731,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-02-18",
+    "protocol": "Ethena",
+    "tvl_usd": 6038748922.19731,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-02-19",
+    "protocol": "Ethena",
+    "tvl_usd": 6095694808.74318,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-02-20",
+    "protocol": "Ethena",
+    "tvl_usd": 6061559425.97751,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-02-21",
+    "protocol": "Ethena",
+    "tvl_usd": 6070982762.19731,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-02-22",
+    "protocol": "Ethena",
+    "tvl_usd": 5936448260.19731,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-02-23",
+    "protocol": "Ethena",
+    "tvl_usd": 5904777730.19731,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-02-24",
+    "protocol": "Ethena",
+    "tvl_usd": 5913948140.97751,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-02-25",
+    "protocol": "Ethena",
+    "tvl_usd": 5897366665.97751,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-02-26",
+    "protocol": "Ethena",
+    "tvl_usd": 5893827199.19731,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-02-27",
+    "protocol": "Ethena",
+    "tvl_usd": 5889030362.39499,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-02-28",
+    "protocol": "Ethena",
+    "tvl_usd": 5897597648.33472,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-01",
+    "protocol": "Ethena",
+    "tvl_usd": 5745802701.33472,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-02",
+    "protocol": "Ethena",
+    "tvl_usd": 5479176306.7372,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-03",
+    "protocol": "Ethena",
+    "tvl_usd": 5482064194.19731,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-04",
+    "protocol": "Ethena",
+    "tvl_usd": 5480592559.59266,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-05",
+    "protocol": "Ethena",
+    "tvl_usd": 5466885700.45205,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-06",
+    "protocol": "Ethena",
+    "tvl_usd": 5465889495.66005,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-07",
+    "protocol": "Ethena",
+    "tvl_usd": 5439545368.21289,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-08",
+    "protocol": "Ethena",
+    "tvl_usd": 5435321847.66229,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-09",
+    "protocol": "Ethena",
+    "tvl_usd": 5474222747.19991,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-10",
+    "protocol": "Ethena",
+    "tvl_usd": 5475295978.18995,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-11",
+    "protocol": "Ethena",
+    "tvl_usd": 5477973980.654,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-12",
+    "protocol": "Ethena",
+    "tvl_usd": 5474444562.20694,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-13",
+    "protocol": "Ethena",
+    "tvl_usd": 5474623776.91012,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-14",
+    "protocol": "Ethena",
+    "tvl_usd": 5481452448.08001,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-15",
+    "protocol": "Ethena",
+    "tvl_usd": 5483256533.78206,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-16",
+    "protocol": "Ethena",
+    "tvl_usd": 5483245342.78206,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-17",
+    "protocol": "Ethena",
+    "tvl_usd": 5482409654.80079,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-18",
+    "protocol": "Ethena",
+    "tvl_usd": 5442307001.78206,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-19",
+    "protocol": "Ethena",
+    "tvl_usd": 5438802860.1761,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-20",
+    "protocol": "Ethena",
+    "tvl_usd": 5436401032.75066,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-21",
+    "protocol": "Ethena",
+    "tvl_usd": 5437834499.71327,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-22",
+    "protocol": "Ethena",
+    "tvl_usd": 5412820576.951611,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-23",
+    "protocol": "Ethena",
+    "tvl_usd": 5414000525.86528,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-24",
+    "protocol": "Ethena",
+    "tvl_usd": 5412466142.71264,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-25",
+    "protocol": "Ethena",
+    "tvl_usd": 5401493151.71264,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-26",
+    "protocol": "Ethena",
+    "tvl_usd": 5399225873.22774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-27",
+    "protocol": "Ethena",
+    "tvl_usd": 5396156761.22774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-28",
+    "protocol": "Ethena",
+    "tvl_usd": 5316858968.53004,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-29",
+    "protocol": "Ethena",
+    "tvl_usd": 5269489804.25484,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-30",
+    "protocol": "Ethena",
+    "tvl_usd": 5269935313.22774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-03-31",
+    "protocol": "Ethena",
+    "tvl_usd": 5270592903.22774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-04-01",
+    "protocol": "Ethena",
+    "tvl_usd": 5283868278.23226,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-04-02",
+    "protocol": "Ethena",
+    "tvl_usd": 5294293006.22774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-04-03",
+    "protocol": "Ethena",
+    "tvl_usd": 5288941864.22774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-04-04",
+    "protocol": "Ethena",
+    "tvl_usd": 5279516638.97476,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-04-05",
+    "protocol": "Ethena",
+    "tvl_usd": 5276283430.22774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-04-06",
+    "protocol": "Ethena",
+    "tvl_usd": 5253672719.22774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-04-07",
+    "protocol": "Ethena",
+    "tvl_usd": 5200681647.22774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-04-08",
+    "protocol": "Ethena",
+    "tvl_usd": 5146443045.70199,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-04-09",
+    "protocol": "Ethena",
+    "tvl_usd": 5128444760.0695305,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-04-10",
+    "protocol": "Ethena",
+    "tvl_usd": 5101400425.22774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-04-11",
+    "protocol": "Ethena",
+    "tvl_usd": 5072790945.79085,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-04-12",
+    "protocol": "Ethena",
+    "tvl_usd": 5044607061.7614,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-04-13",
+    "protocol": "Ethena",
+    "tvl_usd": 5040660546.57496,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-04-14",
+    "protocol": "Ethena",
+    "tvl_usd": 5021779343.22774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-04-15",
+    "protocol": "Ethena",
+    "tvl_usd": 4984278361.22774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-04-16",
+    "protocol": "Ethena",
+    "tvl_usd": 4938332351.22774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-04-17",
+    "protocol": "Ethena",
+    "tvl_usd": 4914444488.22774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-04-18",
+    "protocol": "Ethena",
+    "tvl_usd": 4869715126.22774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-04-19",
+    "protocol": "Ethena",
+    "tvl_usd": 4860583271.22774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-04-20",
+    "protocol": "Ethena",
+    "tvl_usd": 4857680032.22774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-04-21",
+    "protocol": "Ethena",
+    "tvl_usd": 4854874520.22774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-04-22",
+    "protocol": "Ethena",
+    "tvl_usd": 4853038026.22774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-04-23",
+    "protocol": "Ethena",
+    "tvl_usd": 4829127137.95697,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-04-24",
+    "protocol": "Ethena",
+    "tvl_usd": 4802740941.22774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-04-25",
+    "protocol": "Ethena",
+    "tvl_usd": 4789531851.22774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-04-26",
+    "protocol": "Ethena",
+    "tvl_usd": 4787085519.39297,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-04-27",
+    "protocol": "Ethena",
+    "tvl_usd": 4797386715.22774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-04-28",
+    "protocol": "Ethena",
+    "tvl_usd": 4790397778.22774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-04-29",
+    "protocol": "Ethena",
+    "tvl_usd": 4729304139.22774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-04-30",
+    "protocol": "Ethena",
+    "tvl_usd": 4709054007.22774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-01",
+    "protocol": "Ethena",
+    "tvl_usd": 4703864726.66179,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-02",
+    "protocol": "Ethena",
+    "tvl_usd": 4706073970.49774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-03",
+    "protocol": "Ethena",
+    "tvl_usd": 4723344198.49774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-04",
+    "protocol": "Ethena",
+    "tvl_usd": 4721890826.49774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-05",
+    "protocol": "Ethena",
+    "tvl_usd": 4723535627.99553,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-06",
+    "protocol": "Ethena",
+    "tvl_usd": 4732042267.2561,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-07",
+    "protocol": "Ethena",
+    "tvl_usd": 4731988458.15699,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-08",
+    "protocol": "Ethena",
+    "tvl_usd": 4731859397.49774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-09",
+    "protocol": "Ethena",
+    "tvl_usd": 4692265969.9695,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-10",
+    "protocol": "Ethena",
+    "tvl_usd": 4704102059.0277405,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-11",
+    "protocol": "Ethena",
+    "tvl_usd": 4704278388.33008,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-12",
+    "protocol": "Ethena",
+    "tvl_usd": 4702685629.0277405,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-13",
+    "protocol": "Ethena",
+    "tvl_usd": 4786304941.68066,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-14",
+    "protocol": "Ethena",
+    "tvl_usd": 4800314394.0277405,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-15",
+    "protocol": "Ethena",
+    "tvl_usd": 4849476784.55186,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-16",
+    "protocol": "Ethena",
+    "tvl_usd": 4924455223.90587,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-17",
+    "protocol": "Ethena",
+    "tvl_usd": 5019246526.35774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-18",
+    "protocol": "Ethena",
+    "tvl_usd": 5034275654.35774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-19",
+    "protocol": "Ethena",
+    "tvl_usd": 5032298399.35774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-20",
+    "protocol": "Ethena",
+    "tvl_usd": 5035621989.35774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-21",
+    "protocol": "Ethena",
+    "tvl_usd": 5065561017.35774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-22",
+    "protocol": "Ethena",
+    "tvl_usd": 5072038245.35774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-23",
+    "protocol": "Ethena",
+    "tvl_usd": 5147030320.4711895,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-24",
+    "protocol": "Ethena",
+    "tvl_usd": 5251404908.2031,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-25",
+    "protocol": "Ethena",
+    "tvl_usd": 5266977705.15774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-26",
+    "protocol": "Ethena",
+    "tvl_usd": 5264580904.15774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-27",
+    "protocol": "Ethena",
+    "tvl_usd": 5266452191.15774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-28",
+    "protocol": "Ethena",
+    "tvl_usd": 5266785553.15774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-29",
+    "protocol": "Ethena",
+    "tvl_usd": 5273216995.44175,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-30",
+    "protocol": "Ethena",
+    "tvl_usd": 5334629867.8300495,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-05-31",
+    "protocol": "Ethena",
+    "tvl_usd": 5410409844.15774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-06-01",
+    "protocol": "Ethena",
+    "tvl_usd": 5464563665.15774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-06-02",
+    "protocol": "Ethena",
+    "tvl_usd": 5520333405.15774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-06-03",
+    "protocol": "Ethena",
+    "tvl_usd": 5771318651.15774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-06-04",
+    "protocol": "Ethena",
+    "tvl_usd": 5842022118.15774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-06-05",
+    "protocol": "Ethena",
+    "tvl_usd": 5879254895.15774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-06-06",
+    "protocol": "Ethena",
+    "tvl_usd": 5926867866.4374695,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-06-07",
+    "protocol": "Ethena",
+    "tvl_usd": 5941657698.15774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-06-08",
+    "protocol": "Ethena",
+    "tvl_usd": 5949811433.92818,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-06-09",
+    "protocol": "Ethena",
+    "tvl_usd": 5954776368.53656,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-06-10",
+    "protocol": "Ethena",
+    "tvl_usd": 5940739595.86728,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-06-11",
+    "protocol": "Ethena",
+    "tvl_usd": 5942754712.15774,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-06-12",
+    "protocol": "Ethena",
+    "tvl_usd": 6000268232.49438,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-06-13",
+    "protocol": "Ethena",
+    "tvl_usd": 6007185370.1596,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-06-14",
+    "protocol": "Ethena",
+    "tvl_usd": 6008741597.71885,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-06-15",
+    "protocol": "Ethena",
+    "tvl_usd": 6007907650.55771,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-06-16",
+    "protocol": "Ethena",
+    "tvl_usd": 6006202098.86018,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-06-17",
+    "protocol": "Ethena",
+    "tvl_usd": 6008663318.1596,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-06-18",
+    "protocol": "Ethena",
+    "tvl_usd": 6008205289.31127,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-06-19",
+    "protocol": "Ethena",
+    "tvl_usd": 5747980674.88129,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-06-20",
+    "protocol": "Ethena",
+    "tvl_usd": 5714699283.08203,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-06-21",
+    "protocol": "Ethena",
+    "tvl_usd": 5710672475.87406,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-06-22",
+    "protocol": "Ethena",
+    "tvl_usd": 5713628239.86284,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-06-23",
+    "protocol": "Ethena",
+    "tvl_usd": 5710623565.19327,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-06-24",
+    "protocol": "Ethena",
+    "tvl_usd": 5760696364.1596,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-06-25",
+    "protocol": "Ethena",
+    "tvl_usd": 5762693453.05869,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-06-26",
+    "protocol": "Ethena",
+    "tvl_usd": 5504525474.04068,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-06-27",
+    "protocol": "Ethena",
+    "tvl_usd": 5465348575.49789,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-06-28",
+    "protocol": "Ethena",
+    "tvl_usd": 5464662118.4148,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-06-29",
+    "protocol": "Ethena",
+    "tvl_usd": 5458226705.62224,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-06-30",
+    "protocol": "Ethena",
+    "tvl_usd": 5458326742.2641,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-01",
+    "protocol": "Ethena",
+    "tvl_usd": 5457942052.639,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-02",
+    "protocol": "Ethena",
+    "tvl_usd": 5465600549.78124,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-03",
+    "protocol": "Ethena",
+    "tvl_usd": 5463966126.65239,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-04",
+    "protocol": "Ethena",
+    "tvl_usd": 5465255530.04068,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-05",
+    "protocol": "Ethena",
+    "tvl_usd": 5462790254.53246,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-06",
+    "protocol": "Ethena",
+    "tvl_usd": 5464711089.43041,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-07",
+    "protocol": "Ethena",
+    "tvl_usd": 5461677446.25809,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-08",
+    "protocol": "Ethena",
+    "tvl_usd": 5461398969.5345,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-09",
+    "protocol": "Ethena",
+    "tvl_usd": 5464837293.562201,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-10",
+    "protocol": "Ethena",
+    "tvl_usd": 5468559407.02785,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-11",
+    "protocol": "Ethena",
+    "tvl_usd": 5474221124.53526,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-12",
+    "protocol": "Ethena",
+    "tvl_usd": 5480289688.15067,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-13",
+    "protocol": "Ethena",
+    "tvl_usd": 5480236120.9631195,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-14",
+    "protocol": "Ethena",
+    "tvl_usd": 5473375978.04093,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-15",
+    "protocol": "Ethena",
+    "tvl_usd": 5478201518.2794,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-16",
+    "protocol": "Ethena",
+    "tvl_usd": 5483356855.84574,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-17",
+    "protocol": "Ethena",
+    "tvl_usd": 5489397644.071011,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-18",
+    "protocol": "Ethena",
+    "tvl_usd": 5754757721.04068,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-19",
+    "protocol": "Ethena",
+    "tvl_usd": 5943592290.8160305,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-20",
+    "protocol": "Ethena",
+    "tvl_usd": 6107720439.3461895,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-21",
+    "protocol": "Ethena",
+    "tvl_usd": 6258387241.57747,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-22",
+    "protocol": "Ethena",
+    "tvl_usd": 6401941082.84387,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-23",
+    "protocol": "Ethena",
+    "tvl_usd": 6664430795.04068,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-24",
+    "protocol": "Ethena",
+    "tvl_usd": 7066719637.04068,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-25",
+    "protocol": "Ethena",
+    "tvl_usd": 7155091915.92064,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-26",
+    "protocol": "Ethena",
+    "tvl_usd": 7382102195.2047,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-27",
+    "protocol": "Ethena",
+    "tvl_usd": 7461349602.40405,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-28",
+    "protocol": "Ethena",
+    "tvl_usd": 7669755498.11999,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-29",
+    "protocol": "Ethena",
+    "tvl_usd": 7762872442.63272,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-30",
+    "protocol": "Ethena",
+    "tvl_usd": 7895137089.98606,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-07-31",
+    "protocol": "Ethena",
+    "tvl_usd": 8400434060.91986,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-01",
+    "protocol": "Ethena",
+    "tvl_usd": 8681399420.60092,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-02",
+    "protocol": "Ethena",
+    "tvl_usd": 8789500776.6502,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-03",
+    "protocol": "Ethena",
+    "tvl_usd": 8912917748.267311,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-04",
+    "protocol": "Ethena",
+    "tvl_usd": 9446153044.86552,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-05",
+    "protocol": "Ethena",
+    "tvl_usd": 9660863674.337841,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-06",
+    "protocol": "Ethena",
+    "tvl_usd": 9510192304.026821,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-07",
+    "protocol": "Ethena",
+    "tvl_usd": 9759663044.26346,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-08",
+    "protocol": "Ethena",
+    "tvl_usd": 9952091805.06992,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-09",
+    "protocol": "Ethena",
+    "tvl_usd": 9963169001.372719,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-10",
+    "protocol": "Ethena",
+    "tvl_usd": 10256864314.02682,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-11",
+    "protocol": "Ethena",
+    "tvl_usd": 10417655097.01928,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-12",
+    "protocol": "Ethena",
+    "tvl_usd": 10608590463.3905,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-13",
+    "protocol": "Ethena",
+    "tvl_usd": 10853934229.97402,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-14",
+    "protocol": "Ethena",
+    "tvl_usd": 11066080859.8668,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-15",
+    "protocol": "Ethena",
+    "tvl_usd": 11149722122.02682,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-16",
+    "protocol": "Ethena",
+    "tvl_usd": 11422609995.50168,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-17",
+    "protocol": "Ethena",
+    "tvl_usd": 11458848444.66682,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-18",
+    "protocol": "Ethena",
+    "tvl_usd": 11467690532.66682,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-19",
+    "protocol": "Ethena",
+    "tvl_usd": 11574156354.66682,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-20",
+    "protocol": "Ethena",
+    "tvl_usd": 11716478140.95993,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-21",
+    "protocol": "Ethena",
+    "tvl_usd": 11798788825.96708,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-22",
+    "protocol": "Ethena",
+    "tvl_usd": 11916466776.31718,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-23",
+    "protocol": "Ethena",
+    "tvl_usd": 11985949983.3031,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-24",
+    "protocol": "Ethena",
+    "tvl_usd": 12178496917.79764,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-25",
+    "protocol": "Ethena",
+    "tvl_usd": 12205301446.95721,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-26",
+    "protocol": "Ethena",
+    "tvl_usd": 12286734484.66682,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-27",
+    "protocol": "Ethena",
+    "tvl_usd": 12339749247.14548,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-28",
+    "protocol": "Ethena",
+    "tvl_usd": 12399832714.66682,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-29",
+    "protocol": "Ethena",
+    "tvl_usd": 12443676167.66682,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-30",
+    "protocol": "Ethena",
+    "tvl_usd": 12465313774.66682,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-08-31",
+    "protocol": "Ethena",
+    "tvl_usd": 12507365859.66682,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-09-01",
+    "protocol": "Ethena",
+    "tvl_usd": 12544073350.08648,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-09-02",
+    "protocol": "Ethena",
+    "tvl_usd": 12566232524.60766,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-09-03",
+    "protocol": "Ethena",
+    "tvl_usd": 12637301234.79059,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-09-04",
+    "protocol": "Ethena",
+    "tvl_usd": 12768592438.13987,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-09-05",
+    "protocol": "Ethena",
+    "tvl_usd": 12715878516.89244,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-09-06",
+    "protocol": "Ethena",
+    "tvl_usd": 12813802067.46699,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-09-07",
+    "protocol": "Ethena",
+    "tvl_usd": 12897202323.29868,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-09-08",
+    "protocol": "Ethena",
+    "tvl_usd": 12913779865.38074,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-09-09",
+    "protocol": "Ethena",
+    "tvl_usd": 13057840454.867569,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-09-10",
+    "protocol": "Ethena",
+    "tvl_usd": 13260476801.60515,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-09-11",
+    "protocol": "Ethena",
+    "tvl_usd": 13390509681.867569,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-09-12",
+    "protocol": "Ethena",
+    "tvl_usd": 13541165843.23339,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-09-13",
+    "protocol": "Ethena",
+    "tvl_usd": 13655497588.5077,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-09-14",
+    "protocol": "Ethena",
+    "tvl_usd": 13610026137.74698,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-09-15",
+    "protocol": "Ethena",
+    "tvl_usd": 13730596026.482811,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-09-16",
+    "protocol": "Ethena",
+    "tvl_usd": 13861970822.02721,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-09-17",
+    "protocol": "Ethena",
+    "tvl_usd": 13759050706.12757,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-09-18",
+    "protocol": "Ethena",
+    "tvl_usd": 13819985237.39761,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-09-19",
+    "protocol": "Ethena",
+    "tvl_usd": 14088314179.12757,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-09-20",
+    "protocol": "Ethena",
+    "tvl_usd": 14188072616.516449,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-09-21",
+    "protocol": "Ethena",
+    "tvl_usd": 14213730826.3349,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-09-22",
+    "protocol": "Ethena",
+    "tvl_usd": 14212855832.12757,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-09-23",
+    "protocol": "Ethena",
+    "tvl_usd": 14299219432.12757,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-09-24",
+    "protocol": "Ethena",
+    "tvl_usd": 14584705445.12983,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-09-25",
+    "protocol": "Ethena",
+    "tvl_usd": 14563122033.12757,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-09-26",
+    "protocol": "Ethena",
+    "tvl_usd": 14483095044.12757,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-09-27",
+    "protocol": "Ethena",
+    "tvl_usd": 14455765803.12757,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-09-28",
+    "protocol": "Ethena",
+    "tvl_usd": 14461071302.85041,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-09-29",
+    "protocol": "Ethena",
+    "tvl_usd": 14479041039.38049,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-09-30",
+    "protocol": "Ethena",
+    "tvl_usd": 14644755312.24263,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-01",
+    "protocol": "Ethena",
+    "tvl_usd": 14882190483.98266,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-02",
+    "protocol": "Ethena",
+    "tvl_usd": 14904018059.55905,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-03",
+    "protocol": "Ethena",
+    "tvl_usd": 14981656069.12808,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-04",
+    "protocol": "Ethena",
+    "tvl_usd": 14971888572.33106,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-05",
+    "protocol": "Ethena",
+    "tvl_usd": 14976118174.00718,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-06",
+    "protocol": "Ethena",
+    "tvl_usd": 14965699476.87843,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-07",
+    "protocol": "Ethena",
+    "tvl_usd": 14974385085.42711,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-08",
+    "protocol": "Ethena",
+    "tvl_usd": 14963403510.58452,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-09",
+    "protocol": "Ethena",
+    "tvl_usd": 14802433966.2961,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-10",
+    "protocol": "Ethena",
+    "tvl_usd": 14817969689.75656,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-11",
+    "protocol": "Ethena",
+    "tvl_usd": 14304647619.57853,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-12",
+    "protocol": "Ethena",
+    "tvl_usd": 12860347157.84288,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-13",
+    "protocol": "Ethena",
+    "tvl_usd": 12762822632.13403,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-14",
+    "protocol": "Ethena",
+    "tvl_usd": 12756514076.195919,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-15",
+    "protocol": "Ethena",
+    "tvl_usd": 12651757085.46094,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-16",
+    "protocol": "Ethena",
+    "tvl_usd": 12625485910.95812,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-17",
+    "protocol": "Ethena",
+    "tvl_usd": 12531308240.98627,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-18",
+    "protocol": "Ethena",
+    "tvl_usd": 12418122414.21384,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-19",
+    "protocol": "Ethena",
+    "tvl_usd": 12282537928.44861,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-20",
+    "protocol": "Ethena",
+    "tvl_usd": 12223350683.27859,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-21",
+    "protocol": "Ethena",
+    "tvl_usd": 12002431432.08826,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-22",
+    "protocol": "Ethena",
+    "tvl_usd": 11541683146.63251,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-23",
+    "protocol": "Ethena",
+    "tvl_usd": 11177337630.01356,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-24",
+    "protocol": "Ethena",
+    "tvl_usd": 10868375249.724659,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-25",
+    "protocol": "Ethena",
+    "tvl_usd": 10752348875.45379,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-26",
+    "protocol": "Ethena",
+    "tvl_usd": 10647399407.93018,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-27",
+    "protocol": "Ethena",
+    "tvl_usd": 10489262311.17526,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-28",
+    "protocol": "Ethena",
+    "tvl_usd": 10234547178.80637,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-29",
+    "protocol": "Ethena",
+    "tvl_usd": 10091658005.097721,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-30",
+    "protocol": "Ethena",
+    "tvl_usd": 9792304235.974201,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-10-31",
+    "protocol": "Ethena",
+    "tvl_usd": 9675384708.107521,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-11-01",
+    "protocol": "Ethena",
+    "tvl_usd": 9504708325.93137,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-11-02",
+    "protocol": "Ethena",
+    "tvl_usd": 9427325461.86789,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-11-03",
+    "protocol": "Ethena",
+    "tvl_usd": 9410478109.23627,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-11-04",
+    "protocol": "Ethena",
+    "tvl_usd": 9324348076.69122,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-11-05",
+    "protocol": "Ethena",
+    "tvl_usd": 9206206188.287361,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-11-06",
+    "protocol": "Ethena",
+    "tvl_usd": 9120701343.42937,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-11-07",
+    "protocol": "Ethena",
+    "tvl_usd": 9028623689.42157,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-11-08",
+    "protocol": "Ethena",
+    "tvl_usd": 8813206256.837269,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-11-09",
+    "protocol": "Ethena",
+    "tvl_usd": 8710880023.49091,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-11-10",
+    "protocol": "Ethena",
+    "tvl_usd": 8650586843.46386,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-11-11",
+    "protocol": "Ethena",
+    "tvl_usd": 8626265339.940899,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-11-12",
+    "protocol": "Ethena",
+    "tvl_usd": 8582357453.14959,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-11-13",
+    "protocol": "Ethena",
+    "tvl_usd": 8475435237.43269,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-11-14",
+    "protocol": "Ethena",
+    "tvl_usd": 8387676668.71348,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-11-15",
+    "protocol": "Ethena",
+    "tvl_usd": 8289056385.61845,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-11-16",
+    "protocol": "Ethena",
+    "tvl_usd": 8225697879.99279,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-11-17",
+    "protocol": "Ethena",
+    "tvl_usd": 8132702749.03564,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-11-18",
+    "protocol": "Ethena",
+    "tvl_usd": 8028131687.28126,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-11-19",
+    "protocol": "Ethena",
+    "tvl_usd": 7997681632.99668,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-11-20",
+    "protocol": "Ethena",
+    "tvl_usd": 7866522313.169519,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-11-21",
+    "protocol": "Ethena",
+    "tvl_usd": 7795720765.66494,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-11-22",
+    "protocol": "Ethena",
+    "tvl_usd": 7641962751.16978,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-11-23",
+    "protocol": "Ethena",
+    "tvl_usd": 7606518036.77375,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-11-24",
+    "protocol": "Ethena",
+    "tvl_usd": 7583706014.55707,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-11-25",
+    "protocol": "Ethena",
+    "tvl_usd": 7539165643.58522,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-11-26",
+    "protocol": "Ethena",
+    "tvl_usd": 7483746922.39308,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-11-27",
+    "protocol": "Ethena",
+    "tvl_usd": 7476064743.07113,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-11-28",
+    "protocol": "Ethena",
+    "tvl_usd": 7473809839.32433,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-11-29",
+    "protocol": "Ethena",
+    "tvl_usd": 7419120724.03423,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-11-30",
+    "protocol": "Ethena",
+    "tvl_usd": 7397982451.02607,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-01",
+    "protocol": "Ethena",
+    "tvl_usd": 7342553564.0084095,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-02",
+    "protocol": "Ethena",
+    "tvl_usd": 7265314924.50431,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-03",
+    "protocol": "Ethena",
+    "tvl_usd": 7227520923.38882,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-04",
+    "protocol": "Ethena",
+    "tvl_usd": 7119450816.5003395,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-05",
+    "protocol": "Ethena",
+    "tvl_usd": 7038715067.18096,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-06",
+    "protocol": "Ethena",
+    "tvl_usd": 6933738281.90538,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-07",
+    "protocol": "Ethena",
+    "tvl_usd": 6905786254.47525,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-08",
+    "protocol": "Ethena",
+    "tvl_usd": 6900036801.4732,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-09",
+    "protocol": "Ethena",
+    "tvl_usd": 6849310999.29457,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-10",
+    "protocol": "Ethena",
+    "tvl_usd": 6806913382.14168,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-11",
+    "protocol": "Ethena",
+    "tvl_usd": 6760876426.14308,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-12",
+    "protocol": "Ethena",
+    "tvl_usd": 6759070105.2113,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-13",
+    "protocol": "Ethena",
+    "tvl_usd": 6731352931.91432,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-14",
+    "protocol": "Ethena",
+    "tvl_usd": 6728559483.82086,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-15",
+    "protocol": "Ethena",
+    "tvl_usd": 6717511065.22419,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-16",
+    "protocol": "Ethena",
+    "tvl_usd": 6692707732.59298,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-17",
+    "protocol": "Ethena",
+    "tvl_usd": 6656596327.95672,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-18",
+    "protocol": "Ethena",
+    "tvl_usd": 6637626597.4869,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-19",
+    "protocol": "Ethena",
+    "tvl_usd": 6637419451.14957,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-20",
+    "protocol": "Ethena",
+    "tvl_usd": 6634327752.90197,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-21",
+    "protocol": "Ethena",
+    "tvl_usd": 6637497640.55167,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-22",
+    "protocol": "Ethena",
+    "tvl_usd": 6622721265.23571,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-23",
+    "protocol": "Ethena",
+    "tvl_usd": 6586804627.7770195,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-24",
+    "protocol": "Ethena",
+    "tvl_usd": 6549070119.82481,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-25",
+    "protocol": "Ethena",
+    "tvl_usd": 6519287710.23574,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-26",
+    "protocol": "Ethena",
+    "tvl_usd": 6522725134.47395,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-27",
+    "protocol": "Ethena",
+    "tvl_usd": 6503171359.68727,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-28",
+    "protocol": "Ethena",
+    "tvl_usd": 6490780615.43231,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-29",
+    "protocol": "Ethena",
+    "tvl_usd": 6493083433.86764,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-30",
+    "protocol": "Ethena",
+    "tvl_usd": 6487363614.47888,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2025-12-31",
+    "protocol": "Ethena",
+    "tvl_usd": 6465596999.89417,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-01",
+    "protocol": "Ethena",
+    "tvl_usd": 6480476210.23763,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-02",
+    "protocol": "Ethena",
+    "tvl_usd": 6482019803.26496,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-03",
+    "protocol": "Ethena",
+    "tvl_usd": 6487303506.64798,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-04",
+    "protocol": "Ethena",
+    "tvl_usd": 6486560188.31046,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-05",
+    "protocol": "Ethena",
+    "tvl_usd": 6489307107.05826,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-06",
+    "protocol": "Ethena",
+    "tvl_usd": 6488965906.9490795,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-07",
+    "protocol": "Ethena",
+    "tvl_usd": 6489324319.66338,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-08",
+    "protocol": "Ethena",
+    "tvl_usd": 7110537752.03735,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-09",
+    "protocol": "Ethena",
+    "tvl_usd": 7123576647.5503,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-10",
+    "protocol": "Ethena",
+    "tvl_usd": 7156551601.36997,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-11",
+    "protocol": "Ethena",
+    "tvl_usd": 7156250649.16613,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-12",
+    "protocol": "Ethena",
+    "tvl_usd": 7152680988.24976,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-13",
+    "protocol": "Ethena",
+    "tvl_usd": 7187123753.73534,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-14",
+    "protocol": "Ethena",
+    "tvl_usd": 7221698823.82038,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-15",
+    "protocol": "Ethena",
+    "tvl_usd": 7233547645.02146,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-16",
+    "protocol": "Ethena",
+    "tvl_usd": 7291422370.72546,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-17",
+    "protocol": "Ethena",
+    "tvl_usd": 7288844704.03123,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-18",
+    "protocol": "Ethena",
+    "tvl_usd": 7298285590.99867,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-19",
+    "protocol": "Ethena",
+    "tvl_usd": 7307526398.72335,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-20",
+    "protocol": "Ethena",
+    "tvl_usd": 7303454888.74272,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-21",
+    "protocol": "Ethena",
+    "tvl_usd": 7284720414.15886,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-22",
+    "protocol": "Ethena",
+    "tvl_usd": 7284537768.07659,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-23",
+    "protocol": "Ethena",
+    "tvl_usd": 7397291420.59844,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-24",
+    "protocol": "Ethena",
+    "tvl_usd": 7385057286.49398,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-25",
+    "protocol": "Ethena",
+    "tvl_usd": 7377281745.45135,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-26",
+    "protocol": "Ethena",
+    "tvl_usd": 7397358508.50955,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-27",
+    "protocol": "Ethena",
+    "tvl_usd": 7401054810.53501,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-28",
+    "protocol": "Ethena",
+    "tvl_usd": 7401019344.08881,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-29",
+    "protocol": "Ethena",
+    "tvl_usd": 7395056754.18252,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-30",
+    "protocol": "Ethena",
+    "tvl_usd": 7381390441.42812,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-01-31",
+    "protocol": "Ethena",
+    "tvl_usd": 7377826630.98263,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-02-01",
+    "protocol": "Ethena",
+    "tvl_usd": 7351395722.90883,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-02-02",
+    "protocol": "Ethena",
+    "tvl_usd": 7351697857.2854595,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-02-03",
+    "protocol": "Ethena",
+    "tvl_usd": 7384241642.75381,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-02-04",
+    "protocol": "Ethena",
+    "tvl_usd": 7351945281.55283,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-02-05",
+    "protocol": "Ethena",
+    "tvl_usd": 7320242407.92005,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-02-06",
+    "protocol": "Ethena",
+    "tvl_usd": 7288779599.48473,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-02-07",
+    "protocol": "Ethena",
+    "tvl_usd": 7238870286.52915,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-02-08",
+    "protocol": "Ethena",
+    "tvl_usd": 7209938986.19595,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-02-09",
+    "protocol": "Ethena",
+    "tvl_usd": 7207251127.79843,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-02-10",
+    "protocol": "Ethena",
+    "tvl_usd": 7206510418.39439,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-02-11",
+    "protocol": "Ethena",
+    "tvl_usd": 7196689310.03712,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-02-12",
+    "protocol": "Ethena",
+    "tvl_usd": 7136773096.22489,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-02-13",
+    "protocol": "Ethena",
+    "tvl_usd": 7070965931.26383,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-02-14",
+    "protocol": "Ethena",
+    "tvl_usd": 7054024363.83971,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-02-15",
+    "protocol": "Ethena",
+    "tvl_usd": 7033185041.39065,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-02-16",
+    "protocol": "Ethena",
+    "tvl_usd": 7027964774.86866,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-02-17",
+    "protocol": "Ethena",
+    "tvl_usd": 7028575839.20096,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-02-18",
+    "protocol": "Ethena",
+    "tvl_usd": 7028442010.3082,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-02-19",
+    "protocol": "Ethena",
+    "tvl_usd": 7029945755.1228,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-02-20",
+    "protocol": "Ethena",
+    "tvl_usd": 6959885849.4733,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-02-21",
+    "protocol": "Ethena",
+    "tvl_usd": 6982565888.99414,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-02-22",
+    "protocol": "Ethena",
+    "tvl_usd": 6968570121.26688,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-02-23",
+    "protocol": "Ethena",
+    "tvl_usd": 6903541910.67136,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-02-24",
+    "protocol": "Ethena",
+    "tvl_usd": 6861317943.40568,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-02-25",
+    "protocol": "Ethena",
+    "tvl_usd": 6831099175.93232,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-02-26",
+    "protocol": "Ethena",
+    "tvl_usd": 6813881339.69331,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-02-27",
+    "protocol": "Ethena",
+    "tvl_usd": 6814116339.96493,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-02-28",
+    "protocol": "Ethena",
+    "tvl_usd": 6810074834.80654,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-01",
+    "protocol": "Ethena",
+    "tvl_usd": 6791300855.94097,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-02",
+    "protocol": "Ethena",
+    "tvl_usd": 6775305177.67889,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-03",
+    "protocol": "Ethena",
+    "tvl_usd": 6749043605.02909,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-04",
+    "protocol": "Ethena",
+    "tvl_usd": 6741982878.66101,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-05",
+    "protocol": "Ethena",
+    "tvl_usd": 6733956695.39545,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-06",
+    "protocol": "Ethena",
+    "tvl_usd": 6716375939.43439,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-07",
+    "protocol": "Ethena",
+    "tvl_usd": 6698909910.32452,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-08",
+    "protocol": "Ethena",
+    "tvl_usd": 6691897032.50489,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-09",
+    "protocol": "Ethena",
+    "tvl_usd": 6679880500.22921,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-10",
+    "protocol": "Ethena",
+    "tvl_usd": 6669679499.20842,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-11",
+    "protocol": "Ethena",
+    "tvl_usd": 6664997203.00717,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-12",
+    "protocol": "Ethena",
+    "tvl_usd": 6657046877.85422,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-13",
+    "protocol": "Ethena",
+    "tvl_usd": 6662749465.69803,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-14",
+    "protocol": "Ethena",
+    "tvl_usd": 6667171380.08124,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-15",
+    "protocol": "Ethena",
+    "tvl_usd": 6691244351.40502,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-16",
+    "protocol": "Ethena",
+    "tvl_usd": 6688058588.45454,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-17",
+    "protocol": "Ethena",
+    "tvl_usd": 6687678192.62537,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-18",
+    "protocol": "Ethena",
+    "tvl_usd": 6686322981.67137,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-19",
+    "protocol": "Ethena",
+    "tvl_usd": 6684980508.81978,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-20",
+    "protocol": "Ethena",
+    "tvl_usd": 6679161836.3255,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-21",
+    "protocol": "Ethena",
+    "tvl_usd": 6680201584.39182,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-22",
+    "protocol": "Ethena",
+    "tvl_usd": 6677915580.9787,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-23",
+    "protocol": "Ethena",
+    "tvl_usd": 6675464540.90325,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-24",
+    "protocol": "Ethena",
+    "tvl_usd": 6673183322.3504,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-25",
+    "protocol": "Ethena",
+    "tvl_usd": 6672749719.1668,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-26",
+    "protocol": "Ethena",
+    "tvl_usd": 6671686241.76892,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-27",
+    "protocol": "Ethena",
+    "tvl_usd": 6677070753.54553,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-28",
+    "protocol": "Ethena",
+    "tvl_usd": 6661601264.20926,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-29",
+    "protocol": "Ethena",
+    "tvl_usd": 6641599420.99741,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-30",
+    "protocol": "Ethena",
+    "tvl_usd": 6632131024.23215,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-03-31",
+    "protocol": "Ethena",
+    "tvl_usd": 6618376125.15369,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-04-01",
+    "protocol": "Ethena",
+    "tvl_usd": 6633466918.37198,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-04-02",
+    "protocol": "Ethena",
+    "tvl_usd": 6636305239.1046295,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-04-03",
+    "protocol": "Ethena",
+    "tvl_usd": 6641918440.29979,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-04-04",
+    "protocol": "Ethena",
+    "tvl_usd": 6642961255.53364,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-04-05",
+    "protocol": "Ethena",
+    "tvl_usd": 6640657787.79057,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-04-06",
+    "protocol": "Ethena",
+    "tvl_usd": 6638191666.29755,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-04-07",
+    "protocol": "Ethena",
+    "tvl_usd": 6638160545.35969,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-04-08",
+    "protocol": "Ethena",
+    "tvl_usd": 6587323678.95248,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-04-09",
+    "protocol": "Ethena",
+    "tvl_usd": 6586230968.89509,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-04-10",
+    "protocol": "Ethena",
+    "tvl_usd": 6590231268.93669,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-04-11",
+    "protocol": "Ethena",
+    "tvl_usd": 6589964570.89006,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-04-12",
+    "protocol": "Ethena",
+    "tvl_usd": 6580663212.66673,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-04-13",
+    "protocol": "Ethena",
+    "tvl_usd": 6579420251.83245,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-04-14",
+    "protocol": "Ethena",
+    "tvl_usd": 6560715151.26483,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-04-15",
+    "protocol": "Ethena",
+    "tvl_usd": 6648824339.64026,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-04-16",
+    "protocol": "Ethena",
+    "tvl_usd": 6656349760.51016,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-04-17",
+    "protocol": "Ethena",
+    "tvl_usd": 6638068694.52145,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-04-18",
+    "protocol": "Ethena",
+    "tvl_usd": 6651564974.35349,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-04-19",
+    "protocol": "Ethena",
+    "tvl_usd": 6644463537.61147,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-04-20",
+    "protocol": "Ethena",
+    "tvl_usd": 6368896585.7418,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-04-21",
+    "protocol": "Ethena",
+    "tvl_usd": 6029585910.43928,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-04-22",
+    "protocol": "Ethena",
+    "tvl_usd": 5557512552.81249,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-04-23",
+    "protocol": "Ethena",
+    "tvl_usd": 5108676431.50602,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-04-24",
+    "protocol": "Ethena",
+    "tvl_usd": 4489644683.92996,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-04-25",
+    "protocol": "Ethena",
+    "tvl_usd": 4393172586.0844,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-04-26",
+    "protocol": "Ethena",
+    "tvl_usd": 4359118751.18152,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-04-27",
+    "protocol": "Ethena",
+    "tvl_usd": 4298674430.39926,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-04-28",
+    "protocol": "Ethena",
+    "tvl_usd": 4285939796.72845,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-04-29",
+    "protocol": "Ethena",
+    "tvl_usd": 4324829558.245279,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-04-30",
+    "protocol": "Ethena",
+    "tvl_usd": 4342257819.47695,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-01",
+    "protocol": "Ethena",
+    "tvl_usd": 4440908988.79836,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-02",
+    "protocol": "Ethena",
+    "tvl_usd": 4441784268.57793,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-03",
+    "protocol": "Ethena",
+    "tvl_usd": 4419856492.1063595,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-04",
+    "protocol": "Ethena",
+    "tvl_usd": 4451154916.62145,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-05",
+    "protocol": "Ethena",
+    "tvl_usd": 4433691330.79439,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-06",
+    "protocol": "Ethena",
+    "tvl_usd": 4426345198.004419,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-07",
+    "protocol": "Ethena",
+    "tvl_usd": 4532737736.30414,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-08",
+    "protocol": "Ethena",
+    "tvl_usd": 4555260038.77477,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-09",
+    "protocol": "Ethena",
+    "tvl_usd": 4552237969.59907,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-10",
+    "protocol": "Ethena",
+    "tvl_usd": 4549578685.5470295,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-11",
+    "protocol": "Ethena",
+    "tvl_usd": 4563328507.4984,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-12",
+    "protocol": "Ethena",
+    "tvl_usd": 4439980786.39795,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-13",
+    "protocol": "Ethena",
+    "tvl_usd": 4534213842.81233,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-14",
+    "protocol": "Ethena",
+    "tvl_usd": 4765720710.610291,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-15",
+    "protocol": "Ethena",
+    "tvl_usd": 4900048307.25879,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-16",
+    "protocol": "Ethena",
+    "tvl_usd": 5218212932.52787,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-17",
+    "protocol": "Ethena",
+    "tvl_usd": 5354177108.81347,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-18",
+    "protocol": "Ethena",
+    "tvl_usd": 5370211497.80398,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-19",
+    "protocol": "Ethena",
+    "tvl_usd": 5372110887.37144,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-20",
+    "protocol": "Ethena",
+    "tvl_usd": 5388570891.07552,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-21",
+    "protocol": "Ethena",
+    "tvl_usd": 5470104924.32962,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-22",
+    "protocol": "Ethena",
+    "tvl_usd": 5468667416.65231,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-23",
+    "protocol": "Ethena",
+    "tvl_usd": 5472417631.90171,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-24",
+    "protocol": "Ethena",
+    "tvl_usd": 5474083805.86102,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-25",
+    "protocol": "Ethena",
+    "tvl_usd": 5496972559.76855,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-26",
+    "protocol": "Ethena",
+    "tvl_usd": 5497841454.74273,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-27",
+    "protocol": "Ethena",
+    "tvl_usd": 5488438869.58501,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-28",
+    "protocol": "Ethena",
+    "tvl_usd": 5505405679.54291,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-29",
+    "protocol": "Ethena",
+    "tvl_usd": 5483627278.01938,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-30",
+    "protocol": "Ethena",
+    "tvl_usd": 5518667216.59221,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-05-31",
+    "protocol": "Ethena",
+    "tvl_usd": 5517377271.82489,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-06-01",
+    "protocol": "Ethena",
+    "tvl_usd": 5515774528.61154,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-06-02",
+    "protocol": "Ethena",
+    "tvl_usd": 5458573087.09506,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-06-03",
+    "protocol": "Ethena",
+    "tvl_usd": 5403970716.94238,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-06-04",
+    "protocol": "Ethena",
+    "tvl_usd": 5403866545.12221,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-06-05",
+    "protocol": "Ethena",
+    "tvl_usd": 4967311649.963369,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-06-06",
+    "protocol": "Ethena",
+    "tvl_usd": 4953378822.6668,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-06-07",
+    "protocol": "Ethena",
+    "tvl_usd": 4952316953.1406,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-06-08",
+    "protocol": "Ethena",
+    "tvl_usd": 4952944241.32206,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-06-09",
+    "protocol": "Ethena",
+    "tvl_usd": 4950816051.997931,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-06-10",
+    "protocol": "Ethena",
+    "tvl_usd": 4921801585.388121,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-06-11",
+    "protocol": "Ethena",
+    "tvl_usd": 4901648118.31911,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-06-12",
+    "protocol": "Ethena",
+    "tvl_usd": 4944723083.72673,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-06-13",
+    "protocol": "Ethena",
+    "tvl_usd": 4847690658.78443,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-06-14",
+    "protocol": "Ethena",
+    "tvl_usd": 4841578863.4163,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-06-15",
+    "protocol": "Ethena",
+    "tvl_usd": 4837806036.29001,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-06-16",
+    "protocol": "Ethena",
+    "tvl_usd": 4841195317.07886,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-06-17",
+    "protocol": "Ethena",
+    "tvl_usd": 4844576863.64533,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-06-18",
+    "protocol": "Ethena",
+    "tvl_usd": 4866997485.56687,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-06-19",
+    "protocol": "Ethena",
+    "tvl_usd": 4867009572.80144,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-06-20",
+    "protocol": "Ethena",
+    "tvl_usd": 4856774457.74702,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-06-21",
+    "protocol": "Ethena",
+    "tvl_usd": 4851997680.182301,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-06-22",
+    "protocol": "Ethena",
+    "tvl_usd": 4835584263.51636,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-06-23",
+    "protocol": "Ethena",
+    "tvl_usd": 4850061722.61241,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-06-24",
+    "protocol": "Ethena",
+    "tvl_usd": 4858755169.23082,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-06-25",
+    "protocol": "Ethena",
+    "tvl_usd": 4853060250.89886,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-06-26",
+    "protocol": "Ethena",
+    "tvl_usd": 4832898180.40956,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-06-27",
+    "protocol": "Ethena",
+    "tvl_usd": 4859355470.53702,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-06-28",
+    "protocol": "Ethena",
+    "tvl_usd": 4857380869.909491,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-06-29",
+    "protocol": "Ethena",
+    "tvl_usd": 4852355848.46656,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-06-30",
+    "protocol": "Ethena",
+    "tvl_usd": 4835181506.61975,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-01",
+    "protocol": "Ethena",
+    "tvl_usd": 4826614556.077209,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-02",
+    "protocol": "Ethena",
+    "tvl_usd": 4795796526.40287,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-03",
+    "protocol": "Ethena",
+    "tvl_usd": 4824157515.42332,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-04",
+    "protocol": "Ethena",
+    "tvl_usd": 4817453208.73406,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-05",
+    "protocol": "Ethena",
+    "tvl_usd": 4816644762.62572,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-06",
+    "protocol": "Ethena",
+    "tvl_usd": 4802014489.84602,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-07",
+    "protocol": "Ethena",
+    "tvl_usd": 4783388564.86762,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-08",
+    "protocol": "Ethena",
+    "tvl_usd": 4770545709.51333,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-09",
+    "protocol": "Ethena",
+    "tvl_usd": 4763022921.24759,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-10",
+    "protocol": "Ethena",
+    "tvl_usd": 4522564630.51746,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-11",
+    "protocol": "Ethena",
+    "tvl_usd": 4310580819.06776,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-12",
+    "protocol": "Ethena",
+    "tvl_usd": 4236923819.87671,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-13",
+    "protocol": "Ethena",
+    "tvl_usd": 4237864653.25248,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-14",
+    "protocol": "Ethena",
+    "tvl_usd": 4094294966.27059,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-15",
+    "protocol": "Ethena",
+    "tvl_usd": 4254071260.31283,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-16",
+    "protocol": "Ethena",
+    "tvl_usd": 4261790054.11276,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-17",
+    "protocol": "Ethena",
+    "tvl_usd": 4253991713.59614,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-18",
+    "protocol": "Ethena",
+    "tvl_usd": 4256591060.23783,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-19",
+    "protocol": "Ethena",
+    "tvl_usd": 4253554427.99324,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-20",
+    "protocol": "Ethena",
+    "tvl_usd": 4252362139.75964,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-21",
+    "protocol": "Ethena",
+    "tvl_usd": 4266100578.60497,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-22",
+    "protocol": "Ethena",
+    "tvl_usd": 4284028289.43475,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-23",
+    "protocol": "Ethena",
+    "tvl_usd": 4270838974.96257,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-24",
+    "protocol": "Ethena",
+    "tvl_usd": 4216667613.52839,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-25",
+    "protocol": "Ethena",
+    "tvl_usd": 4220234103.68507,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-26",
+    "protocol": "Ethena",
+    "tvl_usd": 4212804638.94054,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-27",
+    "protocol": "Ethena",
+    "tvl_usd": 4208317162.39758,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-28",
+    "protocol": "Ethena",
+    "tvl_usd": 4168086384.14807,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-29",
+    "protocol": "Ethena",
+    "tvl_usd": 4098984646.32018,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-30",
+    "protocol": "Ethena",
+    "tvl_usd": 4084385676.59272,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-07-31",
+    "protocol": "Ethena",
+    "tvl_usd": 4105165546.51961,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-01",
+    "protocol": "Ethena",
+    "tvl_usd": 4108258427.60085,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-02",
+    "protocol": "Ethena",
+    "tvl_usd": 4108241423.635,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-03",
+    "protocol": "Ethena",
+    "tvl_usd": 4095193681.55609,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-04",
+    "protocol": "Ethena",
+    "tvl_usd": 4083678572.88235,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-05",
+    "protocol": "Ethena",
+    "tvl_usd": 4196247914.98791,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-06",
+    "protocol": "Ethena",
+    "tvl_usd": 4207689560.26213,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-07",
+    "protocol": "Ethena",
+    "tvl_usd": 4198063984.84778,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-08",
+    "protocol": "Ethena",
+    "tvl_usd": 4211523585.95938,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-09",
+    "protocol": "Ethena",
+    "tvl_usd": 4229847451.58196,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-10",
+    "protocol": "Ethena",
+    "tvl_usd": 4236619961.84481,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-11",
+    "protocol": "Ethena",
+    "tvl_usd": 4233216690.35905,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-12",
+    "protocol": "Ethena",
+    "tvl_usd": 4242121887.32288,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-13",
+    "protocol": "Ethena",
+    "tvl_usd": 4272534404.88389,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-14",
+    "protocol": "Ethena",
+    "tvl_usd": 4271980796.51303,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-15",
+    "protocol": "Ethena",
+    "tvl_usd": 4277860377.67325,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-16",
+    "protocol": "Ethena",
+    "tvl_usd": 4278306527.17703,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-17",
+    "protocol": "Ethena",
+    "tvl_usd": 4273933479.77523,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-18",
+    "protocol": "Ethena",
+    "tvl_usd": 4284144615.27021,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-19",
+    "protocol": "Ethena",
+    "tvl_usd": 4354843740.399099,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-20",
+    "protocol": "Ethena",
+    "tvl_usd": 4398190338.87673,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-21",
+    "protocol": "Ethena",
+    "tvl_usd": 4389893528.40749,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-22",
+    "protocol": "Ethena",
+    "tvl_usd": 4356077365.17993,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-23",
+    "protocol": "Ethena",
+    "tvl_usd": 4338998087.6208,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-24",
+    "protocol": "Ethena",
+    "tvl_usd": 4323943204.146811,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-25",
+    "protocol": "Ethena",
+    "tvl_usd": 4364528847.45156,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-26",
+    "protocol": "Ethena",
+    "tvl_usd": 4518356739.80645,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-27",
+    "protocol": "Ethena",
+    "tvl_usd": 4486628026.558849,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-28",
+    "protocol": "Ethena",
+    "tvl_usd": 4484674754.36496,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-29",
+    "protocol": "Ethena",
+    "tvl_usd": 4518505265.94044,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-30",
+    "protocol": "Ethena",
+    "tvl_usd": 4511846477.3213005,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-08-31",
+    "protocol": "Ethena",
+    "tvl_usd": 4521948386.7323,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-09-01",
+    "protocol": "Ethena",
+    "tvl_usd": 4558957264.85419,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-09-02",
+    "protocol": "Ethena",
+    "tvl_usd": 4658345866.17247,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-09-03",
+    "protocol": "Ethena",
+    "tvl_usd": 4681331307.42445,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-09-04",
+    "protocol": "Ethena",
+    "tvl_usd": 4706301956.81334,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-09-05",
+    "protocol": "Ethena",
+    "tvl_usd": 4771676973.19987,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-09-06",
+    "protocol": "Ethena",
+    "tvl_usd": 4791766761.53312,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-09-07",
+    "protocol": "Ethena",
+    "tvl_usd": 4810866040.44337,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-09-08",
+    "protocol": "Ethena",
+    "tvl_usd": 4826641961.49814,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-09-09",
+    "protocol": "Ethena",
+    "tvl_usd": 4877269241.81582,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-09-10",
+    "protocol": "Ethena",
+    "tvl_usd": 4908225328.4264,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-09-11",
+    "protocol": "Ethena",
+    "tvl_usd": 4953404261.40669,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-09-12",
+    "protocol": "Ethena",
+    "tvl_usd": 5033055600.83235,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-09-13",
+    "protocol": "Ethena",
+    "tvl_usd": 5026624829.11777,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-09-14",
+    "protocol": "Ethena",
+    "tvl_usd": 5015860115.28131,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-09-15",
+    "protocol": "Ethena",
+    "tvl_usd": 5086591247.41237,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-09-16",
+    "protocol": "Ethena",
+    "tvl_usd": 5118677934.60523,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-09-17",
+    "protocol": "Ethena",
+    "tvl_usd": 5145942289.54734,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-09-18",
+    "protocol": "Ethena",
+    "tvl_usd": 5171583180.82811,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-09-19",
+    "protocol": "Ethena",
+    "tvl_usd": 5250610928.67521,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-09-20",
+    "protocol": "Ethena",
+    "tvl_usd": 5286427414.66656,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-09-21",
+    "protocol": "Ethena",
+    "tvl_usd": 5320713912.8207,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-09-22",
+    "protocol": "Ethena",
+    "tvl_usd": 5353817643.75492,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-09-23",
+    "protocol": "Ethena",
+    "tvl_usd": 5325619919.27289,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-09-24",
+    "protocol": "Ethena",
+    "tvl_usd": 5315757638.59751,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-09-25",
+    "protocol": "Ethena",
+    "tvl_usd": 5324546190.53583,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-09-26",
+    "protocol": "Ethena",
+    "tvl_usd": 5355043586.33983,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-09-27",
+    "protocol": "Ethena",
+    "tvl_usd": 5379126102.34822,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-09-28",
+    "protocol": "Ethena",
+    "tvl_usd": 5386826398.43346,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-09-29",
+    "protocol": "Ethena",
+    "tvl_usd": 5333552823.76365,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-09-30",
+    "protocol": "Ethena",
+    "tvl_usd": 5331944541.49667,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-01",
+    "protocol": "Ethena",
+    "tvl_usd": 5297097971.05753,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-02",
+    "protocol": "Ethena",
+    "tvl_usd": 5330929141.30693,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-03",
+    "protocol": "Ethena",
+    "tvl_usd": 5325256173.23984,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-04",
+    "protocol": "Ethena",
+    "tvl_usd": 5332945048.4182,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-05",
+    "protocol": "Ethena",
+    "tvl_usd": 5338279318.02192,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-06",
+    "protocol": "Ethena",
+    "tvl_usd": 5385524128.72138,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-07",
+    "protocol": "Ethena",
+    "tvl_usd": 5407292226.37791,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-08",
+    "protocol": "Ethena",
+    "tvl_usd": 5303208214.72566,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-09",
+    "protocol": "Ethena",
+    "tvl_usd": 5234298287.17114,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-10",
+    "protocol": "Ethena",
+    "tvl_usd": 5216705285.47107,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-11",
+    "protocol": "Ethena",
+    "tvl_usd": 5192400175.26228,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-12",
+    "protocol": "Ethena",
+    "tvl_usd": 5188718754.40383,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-13",
+    "protocol": "Ethena",
+    "tvl_usd": 5196070469.77537,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-14",
+    "protocol": "Ethena",
+    "tvl_usd": 5196727197.89813,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-15",
+    "protocol": "Ethena",
+    "tvl_usd": 5190187385.6376,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-16",
+    "protocol": "Ethena",
+    "tvl_usd": 5165734939.7397,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-17",
+    "protocol": "Ethena",
+    "tvl_usd": 5145493220.01699,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-18",
+    "protocol": "Ethena",
+    "tvl_usd": 5117956512.38084,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-19",
+    "protocol": "Ethena",
+    "tvl_usd": 5118766317.37913,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-20",
+    "protocol": "Ethena",
+    "tvl_usd": 5111363667.70568,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-21",
+    "protocol": "Ethena",
+    "tvl_usd": 5106591397.77952,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-22",
+    "protocol": "Ethena",
+    "tvl_usd": 5093741849.76914,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-23",
+    "protocol": "Ethena",
+    "tvl_usd": 5064811198.83554,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-24",
+    "protocol": "Ethena",
+    "tvl_usd": 5030874944.45913,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-25",
+    "protocol": "Ethena",
+    "tvl_usd": 5023325487.4682,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-26",
+    "protocol": "Ethena",
+    "tvl_usd": 5019158444.51655,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-27",
+    "protocol": "Ethena",
+    "tvl_usd": 5022771265.8592,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-28",
+    "protocol": "Ethena",
+    "tvl_usd": 4970376178.78052,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-29",
+    "protocol": "Ethena",
+    "tvl_usd": 4961105082.84064,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-30",
+    "protocol": "Ethena",
+    "tvl_usd": 4954794970.15344,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-10-31",
+    "protocol": "Ethena",
+    "tvl_usd": 4957072682.00277,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-11-01",
+    "protocol": "Ethena",
+    "tvl_usd": 4940051697.26135,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-11-02",
+    "protocol": "Ethena",
+    "tvl_usd": 4961678743.43989,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-11-03",
+    "protocol": "Ethena",
+    "tvl_usd": 4980819435.13261,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-11-04",
+    "protocol": "Ethena",
+    "tvl_usd": 4998521093.89214,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-11-05",
+    "protocol": "Ethena",
+    "tvl_usd": 4968216313.85707,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-11-06",
+    "protocol": "Ethena",
+    "tvl_usd": 4958608186.3228,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-11-07",
+    "protocol": "Ethena",
+    "tvl_usd": 5296691817.67639,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-11-08",
+    "protocol": "Ethena",
+    "tvl_usd": 5295079299.05445,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-11-09",
+    "protocol": "Ethena",
+    "tvl_usd": 5355119061.24288,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-11-10",
+    "protocol": "Ethena",
+    "tvl_usd": 5365214852.13284,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-11-11",
+    "protocol": "Ethena",
+    "tvl_usd": 5328018209.48208,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-11-12",
+    "protocol": "Ethena",
+    "tvl_usd": 5286969489.31802,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-11-13",
+    "protocol": "Ethena",
+    "tvl_usd": 5175713881.01473,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-11-14",
+    "protocol": "Ethena",
+    "tvl_usd": 5188314253.13851,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-11-15",
+    "protocol": "Ethena",
+    "tvl_usd": 5188373453.82483,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-11-16",
+    "protocol": "Ethena",
+    "tvl_usd": 5158656268.81085,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-11-17",
+    "protocol": "Ethena",
+    "tvl_usd": 5168228008.0773,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-11-18",
+    "protocol": "Ethena",
+    "tvl_usd": 5134076137.00337,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-11-19",
+    "protocol": "Ethena",
+    "tvl_usd": 5182022853.33994,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-11-20",
+    "protocol": "Ethena",
+    "tvl_usd": 5191821309.25525,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-11-21",
+    "protocol": "Ethena",
+    "tvl_usd": 5185449291.53636,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-11-22",
+    "protocol": "Ethena",
+    "tvl_usd": 5178109564.91576,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-11-23",
+    "protocol": "Ethena",
+    "tvl_usd": 5172855189.50832,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-11-24",
+    "protocol": "Ethena",
+    "tvl_usd": 5182544855.22344,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-11-25",
+    "protocol": "Ethena",
+    "tvl_usd": 5199310942.19025,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-11-26",
+    "protocol": "Ethena",
+    "tvl_usd": 5222184677.05534,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-11-27",
+    "protocol": "Ethena",
+    "tvl_usd": 5233912948.09592,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-11-28",
+    "protocol": "Ethena",
+    "tvl_usd": 5235365278.33787,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-11-29",
+    "protocol": "Ethena",
+    "tvl_usd": 5216783719.07632,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-11-30",
+    "protocol": "Ethena",
+    "tvl_usd": 5222047225.50786,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-12-01",
+    "protocol": "Ethena",
+    "tvl_usd": 5163606655.75792,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-12-02",
+    "protocol": "Ethena",
+    "tvl_usd": 5144703247.59466,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-12-03",
+    "protocol": "Ethena",
+    "tvl_usd": 5122800680.04189,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-12-04",
+    "protocol": "Ethena",
+    "tvl_usd": 5035740927.98707,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-12-05",
+    "protocol": "Ethena",
+    "tvl_usd": 4956002681.67515,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-12-06",
+    "protocol": "Ethena",
+    "tvl_usd": 4919017035.88876,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-12-07",
+    "protocol": "Ethena",
+    "tvl_usd": 4920368829.71132,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-12-08",
+    "protocol": "Ethena",
+    "tvl_usd": 4895434817.64664,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-12-09",
+    "protocol": "Ethena",
+    "tvl_usd": 4884356534.4873,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-12-10",
+    "protocol": "Ethena",
+    "tvl_usd": 4924696807.28431,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-12-11",
+    "protocol": "Ethena",
+    "tvl_usd": 4942340509.65849,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  }
+]

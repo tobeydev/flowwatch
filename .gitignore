@@ -13,6 +13,12 @@ backfill.log
 *.parquet
 data/
 
+# deployment artifacts / secrets
+*.sql.gz
+*.dump
+dumps/
+.streamlit/secrets.toml
+
 # dbt
 02_dbt/target/
 02_dbt/dbt_packages/

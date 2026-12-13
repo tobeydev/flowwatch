@@ -1,0 +1,69 @@
+type Uniswap_V3_mint {
+  id: ID!
+  chainId: Int!
+  blockNumber: Int!
+  blockTimestamp: Int!
+  txHash: String!
+  logIndex: Int!
+  pool: String!
+  sender: String!
+  owner: String!
+  tickLower: BigInt!
+  tickUpper: BigInt!
+  amount: BigInt!
+  amount0: BigInt!
+  amount1: BigInt!
+}
+
+type Uniswap_V3_burn {
+  id: ID!
+  chainId: Int!
+  blockNumber: Int!
+  blockTimestamp: Int!
+  txHash: String!
+  logIndex: Int!
+  pool: String!
+  owner: String!
+  tickLower: BigInt!
+  tickUpper: BigInt!
+  amount: BigInt!
+  amount0: BigInt!
+  amount1: BigInt!
+}
+
+type Uniswap_V3_pools_dim {
+  id: ID!
+  pool: String!
+  token0: String!
+  symbol0: String!
+  decimals_token0: Int!
+  token1: String!
+  symbol1: String!
+  decimals_token1: Int!
+}
+
+type Ethena_usde_Transfer {
+  id: ID!
+  chainId: Int!
+  blockNumber: Int!
+  blockTimestamp: Int!
+  txHash: String!
+  logIndex: Int!
+  token: String!
+  from: String!
+  to: String!
+  value: BigInt!
+}
+
+type Ethena_usdtb_Transfer {
+  id: ID!
+  chainId: Int!
+  blockNumber: Int!
+  blockTimestamp: Int!
+  txHash: String!
+  logIndex: Int!
+  token: String!
+  from: String!
+  to: String!
+  value: BigInt!
+}

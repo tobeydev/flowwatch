@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=./node_modules/envio/evm.schema.json
+name: uniswap_v3_mint_indexer
+description: Indexes Uniswap V3 Mint/Burn events and Ethena Transfer events on Ethereum
+field_selection:
+  transaction_fields:
+    - hash
+contracts:
+  - name: UniswapV3Pool
+    abi_file_path: ./abi.json
+    handler: src/EventHandlers.ts
+    events:
+      - event: Mint
+      - event: Burn
+  - name: EthenaUSDe
+    abi_file_path: ./ethena_abi.json
+    handler: src/EventHandlers.ts
+    events:
+      - event: Transfer
+  - name: EthenaUSDTb
+    abi_file_path: ./ethena_abi.json
+    handler: src/EventHandlers.ts
+    events:
+      - event: Transfer
+chains:
+  - id: 1 # Ethereum Mainnet
+    start_block: 26093737
+    contracts:
+      - name: UniswapV3Pool
+        address:
+          - "0x8ad599c3A0ff1De082011EFDDc58f1908eb6e6D8" # Uniswap V3 USDC/ETH 0.3%
+          - "0x88e6A0c2dDD26FEEb64F039a2c41296FcB3f5640" # Uniswap V3 USDC/ETH 0.05%
+          - "0x4e68Ccd3E89f51C3074ca5072bbAC773960dFa36" # Uniswap V3 USDT/ETH 0.3%
+          - "0x3416cF6C708Da44DB2624D63ea0AAef7113527C6" # Uniswap V3 USDC/USDT 0.01%
+          - "0xbAFeAd7c60Ea473758ED6c6021505E8BBd7e8E5d" # Uniswap V3 AUSD/USDC 0.01%
+      - name: EthenaUSDe
+        address:
+          - "0x4c9EDD5852cd905f086C759E8383e09bff1E68B3" # Ethena USDe
+      - name: EthenaUSDTb
+        address:
+          - "0xC139190F447e929f090Edeb554D95AbB8b18aC1C" # Ethena USDtb

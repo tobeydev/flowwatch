@@ -1,0 +1,33 @@
+# Render blueprint: hosted Postgres + FastAPI for FlowWatch.
+# The Streamlit UI is deployed separately on Streamlit Community Cloud
+# (main file: 05_ui/app.py, env/secret: FLOWWATCH_API_URL=<this API URL>).
+#
+# Apply with Render Dashboard -> New -> Blueprint -> select this repo.
+# Render will create:
+#   - flowwatch-db  (Postgres)
+#   - flowwatch-api (FastAPI web service)
+
+databases:
+  - name: flowwatch-db
+    databaseName: flowwatch
+    user: flowwatch
+    plan: free
+    region: oregon
+
+services:
+  - type: web
+    name: flowwatch-api
+    runtime: python
+    plan: free
+    region: oregon
+    rootDir: 03_api
+    buildCommand: pip install --upgrade pip && pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: flowwatch-db
+          property: connectionString
