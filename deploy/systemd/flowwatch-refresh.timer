@@ -1,0 +1,12 @@
+[Unit]
+Description=Run the FlowWatch daily refresh once a day (catches up after sleep)
+
+[Timer]
+OnCalendar=*-*-* 06:30:00
+# Fire missed runs as soon as the machine/timer wakes up. Plain cron silently
+# skips jobs that fall inside a suspend or power-off window.
+Persistent=true
+Unit=flowwatch-refresh.service
+
+[Install]
+WantedBy=timers.target

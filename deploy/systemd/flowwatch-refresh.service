@@ -1,0 +1,11 @@
+[Unit]
+Description=FlowWatch daily data refresh + hosted Postgres sync
+After=network-online.target flowwatch-indexer.service docker.service
+Wants=flowwatch-indexer.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/tobey/flowwatch
+StateDirectory=flowwatch
+ExecStart=/home/tobey/flowwatch/scripts/daily_refresh.sh
+TimeoutStartSec=7200

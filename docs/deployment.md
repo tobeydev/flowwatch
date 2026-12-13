@@ -84,12 +84,72 @@ The loader filters `SET transaction_timeout` so a Postgres 18 `pg_dump` also res
 
 ### Updating the hosted data later
 
-Repeat the export/restore (the dump uses plain `CREATE TABLE`/`COPY` and will fail on existing tables). For routine refreshes, either:
+The hosted database is a **snapshot**, not a live replica: it does not update by itself.
+Two scripts do the work:
 
-- drop/recreate the database and restore, or
-- re-run the extraction/bootstrap scripts against the hosted `DATABASE_URL`.
+- `scripts/daily_refresh.sh` — waits for the indexer to reach chain head, refreshes
+  prices/TVL, rebuilds the derived flow tables and metric views, then calls the sync
+- `scripts/sync_hosted_db.sh` — exports local Postgres and replaces the hosted `public` schema
 
-TVL/prices refresh jobs are documented in `envio_extraction/docs/db_bootstrap.md`.
+`refresh_token_prices.sh` rebuilds the metric views after reloading prices
+(`refresh_flow_tables.sql` drops them); without that step the API loses
+`flowwatch_daily_net_flows_usd` after every refresh.
+
+#### Automated (recommended)
+
+`scripts/install_schedule.sh` links systemd **user** units from `deploy/systemd/`:
+
+| Unit | What it does |
+| --- | --- |
+| `flowwatch-indexer.service` | keeps `envio start` running, restarts on failure, resumes from its checkpoint after sleep |
+| `flowwatch-refresh.timer` | runs `daily_refresh.sh` daily at 06:30 with `Persistent=true` |
+
+```bash
+./scripts/install_schedule.sh 'postgresql://...:5432/flowwatch_xxx?sslmode=require'
+```
+
+The connection string is written to `~/.config/flowwatch/hosted.env` (mode `0600`) and read
+at run time. Omit the argument to leave the hosted sync disabled and only refresh locally.
+
+`Persistent=true` is the important part: cron silently skips jobs that fall inside a suspend
+or power-off window, which is why the old 01:15 cron entries never ran on this machine.
+
+Check/observe:
+
+```bash
+systemctl --user list-timers flowwatch-refresh.timer
+systemctl --user status flowwatch-indexer.service
+journalctl --user -u flowwatch-indexer -u flowwatch-refresh
+tail -f ~/.local/state/flowwatch/refresh.log
+```
+
+Caveats:
+
+- User units start when you log in. With `Linger=no` they stop at logout; run
+  `sudo loginctl enable-linger tobey` to keep them running headless.
+- `sync_hosted_db.sh` drops and recreates the hosted `public` schema, so the API returns
+  errors for the few seconds the restore takes (the refresh log shows the row counts when
+  it finishes).
+
+#### Manual
+
+```bash
+# 1. Local Envio indexer must be running and caught up
+cd envio_extraction
+ENVIO_PG_PORT=5434 HASURA_EXTERNAL_PORT=8081 pnpm exec envio start
+
+# 2. In another terminal: prices, TVL, flow tables + metric views
+./scripts/refresh_token_prices.sh
+./scripts/refresh_ethena_tvl.sh
+./scripts/refresh_uniswap_v3_tvl.sh
+
+# 3. Export + replace the hosted public schema
+cd ..
+DATABASE_URL='postgresql://...:5432/flowwatch_xxx?sslmode=require' \
+  ./scripts/sync_hosted_db.sh
+```
+
+TVL/prices refresh details are documented in `envio_extraction/docs/db_bootstrap.md`.
 
 ---
 

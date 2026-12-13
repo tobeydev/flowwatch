@@ -32,6 +32,13 @@ run_psql() {
   fi
 }
 
+if [[ "${REPLACE_SCHEMA:-0}" == "1" ]]; then
+  # Destructive: use when refreshing an existing hosted database with a full dump.
+  echo "[load] replacing hosted public schema (REPLACE_SCHEMA=1)"
+  run_psql -c "DROP SCHEMA IF EXISTS public CASCADE;"
+  run_psql -c "CREATE SCHEMA public;"
+fi
+
 echo "[load] restoring $IN -> hosted Postgres"
 # Filter dump-version/psql-version artifacts that break restores:
 #   - pg_dump 17+ writes SET transaction_timeout (unknown to Postgres <=16)

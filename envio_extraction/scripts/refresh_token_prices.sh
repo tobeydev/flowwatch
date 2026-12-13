@@ -30,6 +30,10 @@ SQL
   # Rebuild derived USD flow tables after price refresh.
   "$DOCKER_BIN" exec -i envio-postgres psql -U postgres -d envio-dev < scripts/refresh_flow_tables.sql
 
+  # refresh_flow_tables.sql drops the metric views; recreate them so the API
+  # does not lose flowwatch_daily_net_flows_usd after a scheduled refresh.
+  "$DOCKER_BIN" exec -i envio-postgres psql -U postgres -d envio-dev < scripts/create_flowwatch_metrics_views.sql
+
   "$DOCKER_BIN" exec -i envio-postgres psql -U postgres -d envio-dev \
     -c "SELECT symbol, COUNT(*) rows, MAX(date) max_date FROM public.token_prices GROUP BY symbol ORDER BY symbol;"
   echo "==== $(date -u '+%Y-%m-%dT%H:%M:%SZ') token_prices refresh done ===="

@@ -6560,7 +6560,19 @@
   {
     "date": "2026-12-11",
     "protocol": "Ethena",
-    "tvl_usd": 4942340509.65849,
+    "tvl_usd": 4925764513.84434,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-12-12",
+    "protocol": "Ethena",
+    "tvl_usd": 4991973215.94498,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-12-13",
+    "protocol": "Ethena",
+    "tvl_usd": 5043338132.20958,
     "source": "defillama:https://api.llama.fi/protocol/ethena"
   }
 ]
