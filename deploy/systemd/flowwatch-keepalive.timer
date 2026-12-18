@@ -1,0 +1,10 @@
+[Unit]
+Description=Keep the FlowWatch Render API awake (every 10 minutes)
+
+[Timer]
+OnCalendar=*:0/10
+Persistent=true
+Unit=flowwatch-keepalive.service
+
+[Install]
+WantedBy=timers.target

@@ -103,6 +103,7 @@ Two scripts do the work:
 | --- | --- |
 | `flowwatch-indexer.service` | keeps `envio start` running, restarts on failure, resumes from its checkpoint after sleep |
 | `flowwatch-refresh.timer` | runs `daily_refresh.sh` daily at 06:30 with `Persistent=true` |
+| `flowwatch-keepalive.timer` | pings `/health` every 10 minutes so the free Render service stays warm |
 
 ```bash
 ./scripts/install_schedule.sh 'postgresql://...:5432/flowwatch_xxx?sslmode=require'
@@ -174,7 +175,10 @@ TVL/prices refresh details are documented in `envio_extraction/docs/db_bootstrap
    - Python version: **3.12**
    - Secrets:
      ```toml
-     FLOWWATCH_API_URL = "https://flowwatch-api.onrender.com"
+     FLOWWATCH_API_URL = "https://flowwatch-api-0a3f.onrender.com"
+     # Optional: tune cold-start tolerance (defaults shown)
+     FLOWWATCH_API_TIMEOUT = "120"
+     FLOWWATCH_API_ATTEMPTS = "4"
      ```
 6. Click **Deploy**.
 
@@ -204,10 +208,16 @@ If the name is taken, Streamlit will suggest alternatives.
 
 ## Troubleshooting
 
-**UI shows "Cannot reach API"**
-- Render free API may be waking up. Wait ~60s and refresh.
+**UI shows "Cannot reach API" / `Read timed out`**
+- First check whether the API is actually responding:
+  ```bash
+  curl -m 120 -w '\nHTTP %{http_code} total=%{time_total}s\n' \
+    https://flowwatch-api-0a3f.onrender.com/health
+  ```
+- A cold start can take 30–60s. A hang with **no response headers for 2–3 minutes** is not a normal cold start: the Render service is stuck or sleeping. Go to the Render dashboard → `flowwatch-api` → **Manual Restart** (or **Deploy Latest Commit**), then check the service logs.
 - Check `FLOWWATCH_API_URL` in Streamlit secrets. It must include `https://` and no trailing slash.
-- Open `<api-url>/health` directly in a browser.
+- The UI now retries up to 4 times with a 120s timeout and exponential backoff, so ordinary cold starts no longer break the page.
+- `flowwatch-keepalive.timer` pings `/health` every 10 minutes to prevent the free service from sleeping. It only runs while this machine is logged in (see `Linger=no` caveat above). For a guaranteed-always-on API, upgrade the Render plan or use an external uptime monitor with a deploy hook.
 
 **API 500 / `relation "flowwatch_daily_net_flows_usd" does not exist`**
 - The hosted DB is empty or the restore failed. Re-run step 2 and check the loader's verification counts.

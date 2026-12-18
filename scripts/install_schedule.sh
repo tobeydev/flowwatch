@@ -10,7 +10,7 @@
 # refresh the hosted database. Without it, only the local refresh runs.
 #
 # Uninstall:
-#   systemctl --user disable --now flowwatch-refresh.timer flowwatch-indexer.service
+#   systemctl --user disable --now flowwatch-refresh.timer flowwatch-keepalive.timer flowwatch-indexer.service
 
 set -euo pipefail
 
@@ -22,7 +22,7 @@ URL="${1:-${DATABASE_URL:-}}"
 STATE_DIR="${XDG_STATE_HOME:-$HOME/.local/state}/flowwatch"
 mkdir -p "$UNIT_DIR" "$(dirname "$HOSTED_ENV")" "$STATE_DIR"
 
-for unit in flowwatch-indexer.service flowwatch-refresh.service flowwatch-refresh.timer; do
+for unit in flowwatch-indexer.service flowwatch-refresh.service flowwatch-refresh.timer flowwatch-keepalive.service flowwatch-keepalive.timer; do
   ln -sf "$ROOT_DIR/deploy/systemd/$unit" "$UNIT_DIR/$unit"
   echo "[install] linked $unit"
 done
@@ -48,10 +48,11 @@ fi
 systemctl --user daemon-reload
 systemctl --user enable --now flowwatch-indexer.service
 systemctl --user enable --now flowwatch-refresh.timer
+systemctl --user enable --now flowwatch-keepalive.timer
 
 echo
 systemctl --user --no-pager --lines=0 status flowwatch-indexer.service || true
-systemctl --user list-timers flowwatch-refresh.timer --no-pager
+systemctl --user list-timers flowwatch-refresh.timer flowwatch-keepalive.timer --no-pager
 echo
 echo "[install] done. Logs:"
 echo "  journalctl --user -u flowwatch-indexer -u flowwatch-refresh"

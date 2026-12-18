@@ -1,0 +1,10 @@
+[Unit]
+Description=Ping the FlowWatch Render API to keep the free tier warm
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+# Public health endpoint; override in the unit if the Render URL changes.
+Environment=FLOWWATCH_HEALTH_URL=https://flowwatch-api-0a3f.onrender.com/health
+ExecStart=/usr/bin/curl -fsS --max-time 60 -o /dev/null "${FLOWWATCH_HEALTH_URL}"

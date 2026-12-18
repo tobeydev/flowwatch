@@ -52,10 +52,12 @@ with st.sidebar:
 def api_get(path: str, params: dict | None = None):
     """GET the API with retries so free-tier cold starts don't break the page."""
     url = f"{api_url}{path}"
+    timeout = int(_setting("FLOWWATCH_API_TIMEOUT", "120"))
+    attempts = int(_setting("FLOWWATCH_API_ATTEMPTS", "4"))
     last_error: Exception | None = None
-    for attempt in range(3):
+    for attempt in range(attempts):
         try:
-            r = requests.get(url, params=params, timeout=60)
+            r = requests.get(url, params=params, timeout=timeout)
             if r.status_code in (502, 503, 504):
                 raise requests.HTTPError(
                     f"API returned {r.status_code} (probably waking up)", response=r
@@ -64,8 +66,8 @@ def api_get(path: str, params: dict | None = None):
             return r.json()
         except (requests.ConnectionError, requests.Timeout, requests.HTTPError) as exc:
             last_error = exc
-            if attempt < 2:
-                time.sleep(5)
+            if attempt < attempts - 1:
+                time.sleep(min(5 * 2**attempt, 30))
     assert last_error is not None
     raise last_error
 
