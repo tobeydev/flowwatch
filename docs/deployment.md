@@ -5,7 +5,7 @@ FlowWatch deploys as three pieces:
 | Piece | Host | Result |
 |---|---|---|
 | Postgres (indexed + analytics tables) | Render Postgres | managed DB |
-| FastAPI backend (`03_api`) | Render web service | `https://flowwatch-api.onrender.com` |
+| FastAPI backend (`03_api`) | Render web service | `https://flowwatch-api-0a3f.onrender.com` |
 | Streamlit UI (`05_ui`) | Streamlit Community Cloud | `https://flowwatch.streamlit.app` |
 
 The MCP server (`04_mcp_server`) stays local: it is a **stdio** server that an MCP client launches, so it is not deployed.
@@ -42,7 +42,7 @@ The repo contains `render.yaml`, a Render Blueprint that creates:
 2. Connect the `tobeydev/flowwatch` repo.
 3. Render detects `render.yaml` → **Apply**.
 4. Wait for both resources to become live.
-5. Copy the API URL (e.g. `https://flowwatch-api.onrender.com`).
+5. Copy the API URL (e.g. `https://flowwatch-api-0a3f.onrender.com`).
 6. Check:
    - `https://<api-url>/health` → `{"status":"ok"}`
    - `https://<api-url>/docs` → Swagger UI
