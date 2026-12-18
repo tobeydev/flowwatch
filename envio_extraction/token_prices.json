@@ -1,185 +1,5 @@
 [
   {
-    "date": "2025-12-14",
-    "address": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
-    "symbol": "AUSD",
-    "price": 0.9994181270394968
-  },
-  {
-    "date": "2025-12-14",
-    "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
-    "symbol": "USDC",
-    "price": 1.000054816237861
-  },
-  {
-    "date": "2025-12-14",
-    "address": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
-    "symbol": "USDe",
-    "price": 0.999521479002897
-  },
-  {
-    "date": "2025-12-14",
-    "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
-    "symbol": "USDT",
-    "price": 1.0002048608993803
-  },
-  {
-    "date": "2025-12-14",
-    "address": "0xc139190f447e929f090edeb554d95abb8b18ac1c",
-    "symbol": "USDTb",
-    "price": 1.0010247358961306
-  },
-  {
-    "date": "2025-12-14",
-    "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
-    "symbol": "WETH",
-    "price": 3116.6921457379563
-  },
-  {
-    "date": "2025-12-15",
-    "address": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
-    "symbol": "AUSD",
-    "price": 0.9980770489969588
-  },
-  {
-    "date": "2025-12-15",
-    "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
-    "symbol": "USDC",
-    "price": 1.0000036554119334
-  },
-  {
-    "date": "2025-12-15",
-    "address": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
-    "symbol": "USDe",
-    "price": 0.9994676497435172
-  },
-  {
-    "date": "2025-12-15",
-    "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
-    "symbol": "USDT",
-    "price": 1.00019031632753
-  },
-  {
-    "date": "2025-12-15",
-    "address": "0xc139190f447e929f090edeb554d95abb8b18ac1c",
-    "symbol": "USDTb",
-    "price": 1.0008813939310417
-  },
-  {
-    "date": "2025-12-15",
-    "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
-    "symbol": "WETH",
-    "price": 3062.112944705024
-  },
-  {
-    "date": "2025-12-16",
-    "address": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
-    "symbol": "AUSD",
-    "price": 0.998435691820189
-  },
-  {
-    "date": "2025-12-16",
-    "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
-    "symbol": "USDC",
-    "price": 1.0000151174671563
-  },
-  {
-    "date": "2025-12-16",
-    "address": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
-    "symbol": "USDe",
-    "price": 0.9993627705508528
-  },
-  {
-    "date": "2025-12-16",
-    "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
-    "symbol": "USDT",
-    "price": 1.0000355518186628
-  },
-  {
-    "date": "2025-12-16",
-    "address": "0xc139190f447e929f090edeb554d95abb8b18ac1c",
-    "symbol": "USDTb",
-    "price": 1.0001361600108654
-  },
-  {
-    "date": "2025-12-16",
-    "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
-    "symbol": "WETH",
-    "price": 2964.200890569373
-  },
-  {
-    "date": "2025-12-17",
-    "address": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
-    "symbol": "AUSD",
-    "price": 0.999348058444112
-  },
-  {
-    "date": "2025-12-17",
-    "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
-    "symbol": "USDC",
-    "price": 1.0000800395992002
-  },
-  {
-    "date": "2025-12-17",
-    "address": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
-    "symbol": "USDe",
-    "price": 0.9991466660121971
-  },
-  {
-    "date": "2025-12-17",
-    "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
-    "symbol": "USDT",
-    "price": 0.9999132098992476
-  },
-  {
-    "date": "2025-12-17",
-    "address": "0xc139190f447e929f090edeb554d95abb8b18ac1c",
-    "symbol": "USDTb",
-    "price": 0.9998153325217364
-  },
-  {
-    "date": "2025-12-17",
-    "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
-    "symbol": "WETH",
-    "price": 2963.534926864524
-  },
-  {
-    "date": "2025-12-18",
-    "address": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
-    "symbol": "AUSD",
-    "price": 0.9998677355103406
-  },
-  {
-    "date": "2025-12-18",
-    "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
-    "symbol": "USDC",
-    "price": 1.0000632540065986
-  },
-  {
-    "date": "2025-12-18",
-    "address": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
-    "symbol": "USDe",
-    "price": 0.9995468442746837
-  },
-  {
-    "date": "2025-12-18",
-    "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
-    "symbol": "USDT",
-    "price": 0.9998204078945946
-  },
-  {
-    "date": "2025-12-18",
-    "address": "0xc139190f447e929f090edeb554d95abb8b18ac1c",
-    "symbol": "USDTb",
-    "price": 0.9997898365697656
-  },
-  {
-    "date": "2025-12-18",
-    "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
-    "symbol": "WETH",
-    "price": 2830.8070659469477
-  },
-  {
     "date": "2025-12-19",
     "address": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
     "symbol": "AUSD",
@@ -13107,36 +12927,216 @@
     "date": "2026-12-13",
     "address": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
     "symbol": "AUSD",
-    "price": 0.9994584798794394
+    "price": 0.9994368804385476
   },
   {
     "date": "2026-12-13",
     "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
     "symbol": "USDC",
-    "price": 0.9997978315248626
+    "price": 0.9998657605108668
   },
   {
     "date": "2026-12-13",
     "address": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
     "symbol": "USDe",
-    "price": 0.9997531836940693
+    "price": 0.9998324669914704
   },
   {
     "date": "2026-12-13",
     "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
     "symbol": "USDT",
-    "price": 0.9996537362772846
+    "price": 0.9997191317223443
   },
   {
     "date": "2026-12-13",
     "address": "0xc139190f447e929f090edeb554d95abb8b18ac1c",
     "symbol": "USDTb",
-    "price": 0.9998418059690777
+    "price": 0.9998164422874779
   },
   {
     "date": "2026-12-13",
     "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
     "symbol": "WETH",
-    "price": 1471.9515053495122
+    "price": 1457.4792009153753
+  },
+  {
+    "date": "2026-12-14",
+    "address": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
+    "symbol": "AUSD",
+    "price": 0.9992033551176198
+  },
+  {
+    "date": "2026-12-14",
+    "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "symbol": "USDC",
+    "price": 0.9996907282343322
+  },
+  {
+    "date": "2026-12-14",
+    "address": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
+    "symbol": "USDe",
+    "price": 0.9997303822437588
+  },
+  {
+    "date": "2026-12-14",
+    "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "symbol": "USDT",
+    "price": 0.9995883382620844
+  },
+  {
+    "date": "2026-12-14",
+    "address": "0xc139190f447e929f090edeb554d95abb8b18ac1c",
+    "symbol": "USDTb",
+    "price": 0.9996538587120005
+  },
+  {
+    "date": "2026-12-14",
+    "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+    "symbol": "WETH",
+    "price": 1470.2124059116488
+  },
+  {
+    "date": "2026-12-15",
+    "address": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
+    "symbol": "AUSD",
+    "price": 0.9992015536236724
+  },
+  {
+    "date": "2026-12-15",
+    "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "symbol": "USDC",
+    "price": 0.9997487134614479
+  },
+  {
+    "date": "2026-12-15",
+    "address": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
+    "symbol": "USDe",
+    "price": 0.999594856541855
+  },
+  {
+    "date": "2026-12-15",
+    "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "symbol": "USDT",
+    "price": 0.9994074922602407
+  },
+  {
+    "date": "2026-12-15",
+    "address": "0xc139190f447e929f090edeb554d95abb8b18ac1c",
+    "symbol": "USDTb",
+    "price": 0.9994316102647609
+  },
+  {
+    "date": "2026-12-15",
+    "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+    "symbol": "WETH",
+    "price": 1382.781421809236
+  },
+  {
+    "date": "2026-12-16",
+    "address": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
+    "symbol": "AUSD",
+    "price": 0.998805632147909
+  },
+  {
+    "date": "2026-12-16",
+    "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "symbol": "USDC",
+    "price": 0.9995221459294248
+  },
+  {
+    "date": "2026-12-16",
+    "address": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
+    "symbol": "USDe",
+    "price": 0.9992454911665808
+  },
+  {
+    "date": "2026-12-16",
+    "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "symbol": "USDT",
+    "price": 0.9989354087698421
+  },
+  {
+    "date": "2026-12-16",
+    "address": "0xc139190f447e929f090edeb554d95abb8b18ac1c",
+    "symbol": "USDTb",
+    "price": 0.9990252374929294
+  },
+  {
+    "date": "2026-12-16",
+    "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+    "symbol": "WETH",
+    "price": 1382.0352151148174
+  },
+  {
+    "date": "2026-12-17",
+    "address": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
+    "symbol": "AUSD",
+    "price": 0.9986529337881358
+  },
+  {
+    "date": "2026-12-17",
+    "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "symbol": "USDC",
+    "price": 0.9995450102154805
+  },
+  {
+    "date": "2026-12-17",
+    "address": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
+    "symbol": "USDe",
+    "price": 0.999327258181034
+  },
+  {
+    "date": "2026-12-17",
+    "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "symbol": "USDT",
+    "price": 0.9990697226437993
+  },
+  {
+    "date": "2026-12-17",
+    "address": "0xc139190f447e929f090edeb554d95abb8b18ac1c",
+    "symbol": "USDTb",
+    "price": 0.999403670071906
+  },
+  {
+    "date": "2026-12-17",
+    "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+    "symbol": "WETH",
+    "price": 1358.124028235658
+  },
+  {
+    "date": "2026-12-18",
+    "address": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
+    "symbol": "AUSD",
+    "price": 0.998676317011921
+  },
+  {
+    "date": "2026-12-18",
+    "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "symbol": "USDC",
+    "price": 0.999545677260819
+  },
+  {
+    "date": "2026-12-18",
+    "address": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
+    "symbol": "USDe",
+    "price": 0.9991846657282426
+  },
+  {
+    "date": "2026-12-18",
+    "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "symbol": "USDT",
+    "price": 0.9990362941140328
+  },
+  {
+    "date": "2026-12-18",
+    "address": "0xc139190f447e929f090edeb554d95abb8b18ac1c",
+    "symbol": "USDTb",
+    "price": 0.9989040587433485
+  },
+  {
+    "date": "2026-12-18",
+    "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+    "symbol": "WETH",
+    "price": 1469.5176287811312
   }
 ]

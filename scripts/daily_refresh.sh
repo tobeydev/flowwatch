@@ -54,16 +54,39 @@ wait_for_indexer_head() {
   return 1
 }
 
+# A flaky upstream (DNS/API) must not abort the hosted sync: retry each step,
+# then continue with cached data if it still fails. The scripts themselves fall
+# back to cached prices/TVL where possible and log a clear warning.
+run_step() {
+  local label="$1"
+  shift
+  local attempt=1
+  while (( attempt <= 3 )); do
+    echo "[refresh] $label (attempt $attempt/3)"
+    if "$@"; then
+      return 0
+    fi
+    echo "[refresh] WARN: $label failed (attempt $attempt/3)" >&2
+    if (( attempt == 3 )); then
+      break
+    fi
+    sleep 120
+    attempt=$((attempt + 1))
+  done
+  echo "[refresh] ERROR: $label failed after 3 attempts; continuing with cached data" >&2
+  return 0
+}
+
 wait_for_indexer_head
 
-echo "[refresh] token prices"
-"$ENVIO_DIR/scripts/refresh_token_prices.sh"
+run_step "token prices" env LOG_FILE="$STATE_DIR/token_prices_refresh.log" \
+  "$ENVIO_DIR/scripts/refresh_token_prices.sh"
 
-echo "[refresh] ethena tvl"
-"$ENVIO_DIR/scripts/refresh_ethena_tvl.sh"
+run_step "ethena tvl" env LOG_FILE="$STATE_DIR/ethena_tvl_refresh.log" \
+  "$ENVIO_DIR/scripts/refresh_ethena_tvl.sh"
 
-echo "[refresh] uniswap v3 tvl"
-"$ENVIO_DIR/scripts/refresh_uniswap_v3_tvl.sh"
+run_step "uniswap v3 tvl" env LOG_FILE="$STATE_DIR/uniswap_v3_tvl_refresh.log" \
+  "$ENVIO_DIR/scripts/refresh_uniswap_v3_tvl.sh"
 
 if [[ -f "$HOSTED_ENV" ]]; then
   # shellcheck disable=SC1090

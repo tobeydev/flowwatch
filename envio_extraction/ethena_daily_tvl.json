@@ -6572,7 +6572,37 @@
   {
     "date": "2026-12-13",
     "protocol": "Ethena",
-    "tvl_usd": 5043338132.20958,
+    "tvl_usd": 5026622937.31424,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-12-14",
+    "protocol": "Ethena",
+    "tvl_usd": 5108388425.88901,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-12-15",
+    "protocol": "Ethena",
+    "tvl_usd": 5077708150.60764,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-12-16",
+    "protocol": "Ethena",
+    "tvl_usd": 5070009420.63912,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-12-17",
+    "protocol": "Ethena",
+    "tvl_usd": 5061609289.82469,
+    "source": "defillama:https://api.llama.fi/protocol/ethena"
+  },
+  {
+    "date": "2026-12-18",
+    "protocol": "Ethena",
+    "tvl_usd": 5081336039.45418,
     "source": "defillama:https://api.llama.fi/protocol/ethena"
   }
 ]

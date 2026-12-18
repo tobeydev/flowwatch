@@ -14241,7 +14241,42 @@
     "date": "2026-12-13",
     "protocol": "Uniswap V3",
     "chain": "Ethereum",
-    "tvl_usd": 584458193,
+    "tvl_usd": 580657695,
+    "source": "defillama:https://api.llama.fi/protocol/uniswap-v3"
+  },
+  {
+    "date": "2026-12-14",
+    "protocol": "Uniswap V3",
+    "chain": "Ethereum",
+    "tvl_usd": 574411357,
+    "source": "defillama:https://api.llama.fi/protocol/uniswap-v3"
+  },
+  {
+    "date": "2026-12-15",
+    "protocol": "Uniswap V3",
+    "chain": "Ethereum",
+    "tvl_usd": 553829141,
+    "source": "defillama:https://api.llama.fi/protocol/uniswap-v3"
+  },
+  {
+    "date": "2026-12-16",
+    "protocol": "Uniswap V3",
+    "chain": "Ethereum",
+    "tvl_usd": 556307866,
+    "source": "defillama:https://api.llama.fi/protocol/uniswap-v3"
+  },
+  {
+    "date": "2026-12-17",
+    "protocol": "Uniswap V3",
+    "chain": "Ethereum",
+    "tvl_usd": 550220441,
+    "source": "defillama:https://api.llama.fi/protocol/uniswap-v3"
+  },
+  {
+    "date": "2026-12-18",
+    "protocol": "Uniswap V3",
+    "chain": "Ethereum",
+    "tvl_usd": 579555962,
     "source": "defillama:https://api.llama.fi/protocol/uniswap-v3"
   }
 ]

@@ -29,10 +29,16 @@ done
 
 if [[ -n "$URL" ]]; then
   umask 077
+  TMP_ENV="$(mktemp "${HOSTED_ENV}.XXXXXX")"
   {
     echo "# FlowWatch hosted database credentials (read by scripts/daily_refresh.sh)"
     printf 'DATABASE_URL=%q\n' "$URL"
-  } >"$HOSTED_ENV"
+    # Keep other settings the user added, e.g. FLOWWATCH_READONLY_ROLE.
+    if [[ -f "$HOSTED_ENV" ]]; then
+      grep -vE '^(DATABASE_URL=|# FlowWatch hosted database credentials)' "$HOSTED_ENV" || true
+    fi
+  } >"$TMP_ENV"
+  mv "$TMP_ENV" "$HOSTED_ENV"
   chmod 600 "$HOSTED_ENV"
   echo "[install] wrote $HOSTED_ENV (0600)"
 else

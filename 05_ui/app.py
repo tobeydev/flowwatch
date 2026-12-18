@@ -104,6 +104,16 @@ if not flows_df.empty:
     for c in ["inflow_usd", "outflow_usd", "net_flow_usd", "gross_flow_usd"]:
         flows_df[c] = pd.to_numeric(flows_df[c], errors="coerce")
     max_date = flows_df["date"].max()
+    freshness_days = (
+        pd.Timestamp.now(tz="UTC").normalize().tz_localize(None) - max_date
+    ).days
+    if freshness_days > 2:
+        st.warning(
+            f"Flow data ends {max_date.date()} ({freshness_days} days ago). "
+            "The hosted snapshot may not have refreshed yet."
+        )
+    else:
+        st.caption(f"Flow data through {max_date.date()} (UTC).")
     start_date = max_date - pd.Timedelta(days=days - 1)
     fdf = flows_df[flows_df["date"] >= start_date].copy()
 else:

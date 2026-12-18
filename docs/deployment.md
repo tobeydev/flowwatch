@@ -114,6 +114,12 @@ at run time. Omit the argument to leave the hosted sync disabled and only refres
 `Persistent=true` is the important part: cron silently skips jobs that fall inside a suspend
 or power-off window, which is why the old 01:15 cron entries never ran on this machine.
 
+The refresh is also resilient to flaky upstreams: each step is retried up to 3 times, and the
+price extractor retries DNS/network failures (e.g. `getaddrinfo EAI_AGAIN` while the host network
+is coming up) before falling back to cached prices (forward-filled up to 7 days, with a warning)
+so the hosted snapshot still advances. If a step ultimately fails, the log says so explicitly —
+check it rather than assuming the timer fired successfully.
+
 Check/observe:
 
 ```bash
@@ -121,6 +127,8 @@ systemctl --user list-timers flowwatch-refresh.timer
 systemctl --user status flowwatch-indexer.service
 journalctl --user -u flowwatch-indexer -u flowwatch-refresh
 tail -f ~/.local/state/flowwatch/refresh.log
+# per-step logs:
+tail -f ~/.local/state/flowwatch/{token_prices_refresh,ethena_tvl_refresh,uniswap_v3_tvl_refresh}.log
 ```
 
 Caveats:
@@ -129,7 +137,10 @@ Caveats:
   `sudo loginctl enable-linger tobey` to keep them running headless.
 - `sync_hosted_db.sh` drops and recreates the hosted `public` schema, so the API returns
   errors for the few seconds the restore takes (the refresh log shows the row counts when
-  it finishes).
+  it finishes). This also drops object grants; if you share read-only access (e.g. for the MCP
+  server), add `FLOWWATCH_READONLY_ROLE=flowwatch_reader` to `~/.config/flowwatch/hosted.env`
+  and `load_remote_db.sh` will re-grant `SELECT` after each restore. See
+  `04_mcp_server/README.md` for the client config and role setup.
 
 #### Manual
 

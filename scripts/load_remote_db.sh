@@ -56,6 +56,26 @@ gunzip -c "$IN" \
       docker exec -i envio-postgres psql "$DATABASE_URL" -v ON_ERROR_STOP=1
     fi
 
+# Optional read-only role for MCP/analytics consumers. The hosted schema is
+# dropped and recreated on a full refresh, so object grants must be re-applied
+# after every restore (see 04_mcp_server/README.md).
+if [[ -n "${FLOWWATCH_READONLY_ROLE:-}" ]]; then
+  ROLE="$FLOWWATCH_READONLY_ROLE"
+  if [[ ! "$ROLE" =~ ^[A-Za-z_][A-Za-z0-9_]*$ ]]; then
+    echo "[load] WARN: invalid FLOWWATCH_READONLY_ROLE '$ROLE'; skipping grants" >&2
+  else
+    role_exists="$(run_psql -tAc "SELECT 1 FROM pg_roles WHERE rolname = '$ROLE'" 2>/dev/null | tr -d '[:space:]' || true)"
+    if [[ "$role_exists" == "1" ]]; then
+      echo "[load] granting SELECT to read-only role $ROLE"
+      run_psql -q -c "GRANT USAGE ON SCHEMA public TO \"$ROLE\";"
+      run_psql -q -c "GRANT SELECT ON ALL TABLES IN SCHEMA public TO \"$ROLE\";"
+      run_psql -q -c "ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT ON TABLES TO \"$ROLE\";"
+    else
+      echo "[load] WARN: role '$ROLE' does not exist; skipping grants" >&2
+    fi
+  fi
+fi
+
 echo "[load] verifying row counts"
 run_psql -c "
   SELECT 'Uniswap_V3_mint' AS object, COUNT(*) FROM public.\"Uniswap_V3_mint\"
